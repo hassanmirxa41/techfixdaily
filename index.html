@@ -1,0 +1,1261 @@
+<!doctype html>
+<html lang="ur">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>TechFixDaily — Roz Ke Tech Masail, Asaan Hal</title>
+<meta name="description" content="TechFixDaily par Android, iPhone, Windows laptop, Wi-Fi aur WhatsApp ke aam masail ke asaan step-by-step hal Roman Urdu mein. Storage full, battery, slow internet, charging — har maslay ka hal." />
+<meta name="keywords" content="tech fix, android storage full, whatsapp storage, wifi password, laptop slow, phone battery, roman urdu tech guides, pakistan" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="TechFixDaily" />
+<meta property="og:title" content="TechFixDaily — Roz Ke Tech Masail, Asaan Hal" />
+<meta property="og:description" content="Android, iPhone, Windows, Wi-Fi aur WhatsApp ke masail ke asaan hal, step by step Roman Urdu mein." />
+<meta property="og:locale" content="ur_PK" />
+<meta name="robots" content="index, follow" />
+<meta name="author" content="Hassan — TechFixDaily" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="TechFixDaily — Roz Ke Tech Masail, Asaan Hal" />
+<meta name="twitter:description" content="Android, iPhone, Windows, Wi-Fi aur WhatsApp ke masail ke asaan hal, step by step Roman Urdu mein." />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"TechFixDaily","description":"Roz ke tech masail, asaan hal — Android, iPhone, Windows, Wi-Fi aur WhatsApp guides Roman Urdu mein.","inLanguage":"ur","publisher":{"@type":"Person","name":"Hassan","email":"hassanmirxa41@gmail.com"}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --bg:#eef3f8; --surface:#ffffff; --surface-2:#f4f8fc; --ink:#0b2239; --muted:#5a7186;
+    --navy:#0a2540; --navy-2:#0d3358; --teal:#0b9b8a; --teal-ink:#067a6c; --orange:#f96d00;
+    --orange-soft:#fff1e6; --border:#dde7f0; --warn-bg:#fff7e0; --warn-border:#f0c94a; --warn-ink:#7a5b00;
+    --shadow:0 2px 10px rgba(10,37,64,.07),0 10px 28px rgba(10,37,64,.06);
+    --radius:16px; --nav-h:64px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#06182b; --surface:#0c2745; --surface-2:#0a2138; --ink:#eaf3fb; --muted:#9db4c8;
+      --navy:#0a2540; --navy-2:#103a63; --teal:#17bfa8; --teal-ink:#2fd8c2; --orange:#ff8a3d;
+      --orange-soft:#3a2410; --border:#1b3d5f; --warn-bg:#33290c; --warn-border:#8a6d1f; --warn-ink:#f2d27c;
+      --shadow:0 2px 10px rgba(0,0,0,.35),0 10px 28px rgba(0,0,0,.3);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;
+    padding-bottom:calc(var(--nav-h) + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)) + 8px);
+  }
+  h1,h2,h3{font-family:"Sora","Manrope",sans-serif;line-height:1.25;margin:0}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+  .mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+
+  /* ---------- Header ---------- */
+  header.top{
+    position:sticky;top:0;z-index:40;background:var(--navy);color:#fff;
+    box-shadow:0 4px 18px rgba(4,20,38,.35);
+  }
+  .top-in{display:flex;align-items:center;gap:12px;height:60px}
+  .logo{display:flex;align-items:center;gap:10px;min-height:44px}
+  .logo-mark{
+    width:38px;height:38px;border-radius:11px;flex:none;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--teal),#0d7ea8);box-shadow:inset 0 0 0 1px rgba(255,255,255,.18);
+  }
+  .logo-mark svg{width:22px;height:22px}
+  .logo-name{font-family:"Sora",sans-serif;font-weight:800;font-size:1.22rem;letter-spacing:-.01em}
+  .logo-name em{font-style:normal;color:var(--orange)}
+  .logo-tag{display:block;font-size:.68rem;font-weight:600;color:#a9c6de;letter-spacing:.04em;margin-top:-3px}
+  .top nav{display:none;margin-left:auto;gap:4px}
+  .top nav a{padding:9px 13px;border-radius:10px;font-weight:700;font-size:.92rem;color:#d7e7f5}
+  .top nav a:hover{background:rgba(255,255,255,.1);color:#fff}
+  .top nav a.active{background:rgba(255,255,255,.14);color:#fff}
+  .icon-btn{
+    margin-left:auto;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.22);
+    background:rgba(255,255,255,.08);color:#fff;display:grid;place-items:center;
+  }
+  .icon-btn svg{width:21px;height:21px}
+  @media(min-width:860px){ .top nav{display:flex} .icon-btn{margin-left:8px} }
+
+  main{display:block;padding:18px 0 8px}
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;border-radius:20px;color:#fff;
+    background:
+      radial-gradient(circle at 88% -10%,rgba(23,191,168,.5),transparent 46%),
+      radial-gradient(circle at -6% 110%,rgba(249,109,0,.42),transparent 44%),
+      linear-gradient(128deg,#081f38 0%,#0a2c4e 58%,#0b3a5c 100%);
+    padding:26px 20px 22px;box-shadow:var(--shadow);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.16;
+    background-image:radial-gradient(rgba(255,255,255,.85) 1px,transparent 1.4px);
+    background-size:22px 22px;mask-image:linear-gradient(100deg,transparent 55%,#000 100%);
+    -webkit-mask-image:linear-gradient(100deg,transparent 55%,#000 100%);
+  }
+  .hero h1{font-size:clamp(1.55rem,5.4vw,2.35rem);font-weight:800;letter-spacing:-.015em;max-width:15em;position:relative;z-index:1}
+  .hero h1 .hl{color:#ffb27a}
+  .hero p{margin:10px 0 0;color:#c4dcee;max-width:36em;position:relative;z-index:1;font-size:.99rem}
+  .search-box{position:relative;z-index:1;margin-top:18px;display:flex;gap:8px}
+  .search-field{
+    flex:1 1 auto;min-width:0;display:flex;align-items:center;gap:9px;background:#fff;border-radius:13px;
+    padding:0 14px;min-height:50px;box-shadow:0 8px 22px rgba(2,14,28,.35);
+  }
+  .search-field svg{width:20px;height:20px;flex:none;color:#7d93a9}
+  .search-field input{border:0;outline:0;flex:1;min-width:0;font:inherit;font-weight:600;color:#0b2239;background:transparent;height:50px}
+  .search-field input::placeholder{color:#8aa2b8;font-weight:500}
+  .search-go{
+    flex:none;border:0;border-radius:13px;background:var(--orange);color:#fff;font-weight:800;
+    padding:0 20px;min-height:50px;font-size:.97rem;box-shadow:0 8px 22px rgba(249,109,0,.4);
+  }
+  .search-go:active{transform:translateY(1px)}
+  .hero-tags{position:relative;z-index:1;margin-top:14px;display:flex;flex-wrap:wrap;gap:7px}
+  .hero-tags a{
+    font-size:.8rem;font-weight:700;color:#dceefb;border:1px solid rgba(255,255,255,.3);
+    padding:6px 11px;border-radius:999px;background:rgba(255,255,255,.07);
+  }
+  @media(max-width:520px){ .search-go{padding:0 15px} }
+
+  /* ---------- Ad slots (Adsterra placeholders) ---------- */
+  .ad-slot{
+    margin:18px auto;border:1.5px dashed var(--border);border-radius:14px;background:var(--surface-2);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    color:var(--muted);text-align:center;padding:10px;width:100%;
+  }
+  .ad-slot .ad-label{font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .ad-slot .ad-name{font-family:"Sora",sans-serif;font-weight:700;font-size:.95rem;color:var(--ink)}
+  .ad-slot .ad-size{font-size:.78rem}
+  .ad-top{max-width:728px;min-height:90px}
+  .ad-box{max-width:300px;min-height:250px}
+  .ad-native{max-width:728px;min-height:118px}
+  .ad-size .sz-mobile{display:none}
+  @media(max-width:760px){
+    .ad-top{min-height:50px}
+    .ad-size .sz-desktop{display:none}
+    .ad-size .sz-mobile{display:inline}
+  }
+
+  /* ---------- Sections & cards ---------- */
+  .sec-head{display:flex;align-items:baseline;gap:12px;margin:28px 0 14px}
+  .sec-head h2{font-size:1.28rem;font-weight:800;letter-spacing:-.01em}
+  .sec-head .rule{flex:1;height:2px;background:var(--border);border-radius:2px;align-self:center}
+  .sec-head a{font-weight:800;font-size:.88rem;color:var(--teal-ink);padding:8px 2px}
+  .sec-sub{color:var(--muted);margin:-8px 0 14px;font-size:.93rem}
+
+  .today{
+    display:grid;gap:0;background:var(--surface);border:1px solid var(--border);
+    border-radius:20px;overflow:hidden;box-shadow:var(--shadow);
+  }
+  .today-art{
+    min-height:150px;display:flex;align-items:flex-end;padding:16px;position:relative;color:#fff;
+    background:linear-gradient(130deg,#0b3a5c,#0b9b8a 130%);
+  }
+  .today-art .big-ic{position:absolute;right:14px;top:14px;width:92px;height:92px;opacity:.28}
+  .badge-today{
+    display:inline-flex;align-items:center;gap:6px;background:var(--orange);color:#fff;
+    font-weight:800;font-size:.78rem;padding:6px 12px;border-radius:999px;letter-spacing:.02em;
+  }
+  .today-body{padding:18px}
+  .today-body h3{font-size:1.32rem;font-weight:800}
+  .today-body p{color:var(--muted);margin:8px 0 0}
+  .today-cta{
+    display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:var(--navy);color:#fff;
+    font-weight:800;padding:12px 20px;border-radius:12px;min-height:48px;
+  }
+  @media(prefers-color-scheme:dark){ .today-cta{background:var(--orange)} }
+  @media(min-width:760px){
+    .today{grid-template-columns:300px 1fr}
+    .today-art{min-height:100%}
+    .today-body{padding:24px}
+  }
+
+  .cat-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media(min-width:700px){ .cat-grid{grid-template-columns:repeat(3,1fr)} }
+  .cat-card{
+    background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:16px;box-shadow:var(--shadow);display:block;transition:transform .15s ease,border-color .15s ease;
+  }
+  .cat-card:hover{transform:translateY(-2px);border-color:var(--teal)}
+  .cat-ic{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;margin-bottom:11px}
+  .cat-ic svg{width:25px;height:25px}
+  .cat-card h3{font-size:1.02rem;font-weight:800}
+  .cat-card p{margin:3px 0 0;color:var(--muted);font-size:.85rem;line-height:1.45}
+  .cat-count{margin-top:10px;font-size:.78rem;font-weight:800;color:var(--teal-ink)}
+
+  .guide-grid{display:grid;gap:12px}
+  @media(min-width:700px){ .guide-grid{grid-template-columns:repeat(2,1fr)} }
+  @media(min-width:1020px){ .guide-grid.cols-3{grid-template-columns:repeat(3,1fr)} }
+  .g-card{
+    position:relative;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);
+    padding:16px 16px 14px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:7px;
+    transition:transform .15s ease,border-color .15s ease;
+  }
+  .g-card:hover{transform:translateY(-2px);border-color:var(--teal)}
+  .g-top{display:flex;align-items:center;gap:9px}
+  .g-ic{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;flex:none}
+  .g-ic svg{width:21px;height:21px}
+  .g-cat{font-size:.74rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  .fav-btn{
+    margin-left:auto;width:40px;height:40px;flex:none;border-radius:11px;border:1px solid var(--border);
+    background:var(--surface-2);display:grid;place-items:center;color:var(--muted);position:relative;z-index:2;
+  }
+  .fav-btn svg{width:19px;height:19px}
+  .fav-btn.on{color:#e0245e;border-color:#f3b8cb;background:#fdeef3}
+  @media(prefers-color-scheme:dark){ .fav-btn.on{background:#3d1424;border-color:#6e2742} }
+  .fav-btn.on svg path{fill:currentColor}
+  .g-card h3{font-size:1.06rem;font-weight:800;padding-right:2px}
+  .g-card .g-link{position:absolute;inset:0;border-radius:var(--radius)}
+  .g-card p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.55;flex:1}
+  .g-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+  .chip{
+    display:inline-flex;align-items:center;gap:5px;font-size:.76rem;font-weight:700;
+    background:var(--surface-2);border:1px solid var(--border);color:var(--muted);
+    padding:4px 9px;border-radius:999px;
+  }
+  .chip svg{width:13px;height:13px}
+  .chip.level-easy{color:var(--teal-ink);border-color:var(--teal)}
+  .chip.level-mid{color:#b25e00;border-color:#f0b26b}
+  @media(prefers-color-scheme:dark){ .chip.level-mid{color:#ffb27a} }
+  .chip.pop{color:var(--orange);border-color:var(--orange);background:var(--orange-soft)}
+
+  /* ---------- Guide page ---------- */
+  .crumb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.86rem;font-weight:700;color:var(--muted);margin:4px 0 12px}
+  .crumb a{color:var(--teal-ink);padding:6px 2px}
+  .guide-layout{display:grid;gap:22px}
+  @media(min-width:980px){ .guide-layout{grid-template-columns:minmax(0,1fr) 320px;align-items:start} }
+  article.guide{background:var(--surface);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow);padding:22px 18px}
+  @media(min-width:700px){ article.guide{padding:30px 32px} }
+  article.guide h1{font-size:clamp(1.45rem,4.6vw,2rem);font-weight:800;letter-spacing:-.015em}
+  .guide-meta{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin:16px 0 4px}
+  .guide-meta .fav-btn{margin-left:0}
+  .fav-wide{
+    display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 15px;border-radius:11px;
+    border:1px solid var(--border);background:var(--surface-2);font-weight:800;font-size:.88rem;color:var(--ink);
+  }
+  .fav-wide svg{width:18px;height:18px}
+  .fav-wide.on{color:#e0245e;border-color:#f3b8cb;background:#fdeef3}
+  @media(prefers-color-scheme:dark){ .fav-wide.on{background:#3d1424;border-color:#6e2742} }
+  .fav-wide.on svg path{fill:currentColor}
+  .lead{font-size:1.04rem;color:var(--ink);margin:14px 0 0}
+  .lead + p{color:var(--muted)}
+  article.guide h2{font-size:1.22rem;font-weight:800;margin:28px 0 6px}
+  .steps{list-style:none;margin:14px 0 0;padding:0;counter-reset:step}
+  .steps li{position:relative;padding:0 0 20px 52px;counter-increment:step}
+  .steps li::before{
+    content:counter(step);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:12px;
+    background:linear-gradient(135deg,var(--teal),#0d7ea8);color:#fff;font-family:"Sora",sans-serif;
+    font-weight:800;display:grid;place-items:center;font-size:.98rem;box-shadow:0 5px 14px rgba(11,155,138,.35);
+  }
+  .steps li::after{
+    content:"";position:absolute;left:17.5px;top:42px;bottom:2px;width:2px;
+    background:repeating-linear-gradient(var(--border) 0 5px,transparent 5px 10px);
+  }
+  .steps li:last-child{padding-bottom:4px}
+  .steps li:last-child::after{display:none}
+  .steps h3{font-size:1.02rem;font-weight:800;padding-top:5px}
+  .steps p{margin:4px 0 0;color:var(--muted)}
+  .steps b,.lead b{color:var(--ink)}
+  .warn{
+    margin:22px 0 0;border:1.5px solid var(--warn-border);background:var(--warn-bg);color:var(--warn-ink);
+    border-radius:14px;padding:15px 16px;display:flex;gap:12px;
+  }
+  .warn svg{width:24px;height:24px;flex:none;margin-top:1px}
+  .warn h3{font-size:.98rem;font-weight:800}
+  .warn p{margin:3px 0 0;font-size:.93rem;line-height:1.55}
+  .still{background:var(--surface-2);border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin-top:14px}
+  .still ul{margin:6px 0 0;padding-left:20px;color:var(--muted)}
+  .still li{margin:5px 0}
+  .side-box{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:16px;margin-top:16px}
+  .side-box h3{font-size:.98rem;font-weight:800;margin-bottom:10px}
+  .side-link{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--border);font-weight:700;font-size:.92rem;line-height:1.4}
+  .side-link:first-of-type{border-top:0;padding-top:2px}
+  .side-link .g-ic{width:32px;height:32px;border-radius:9px}
+  .side-link .g-ic svg{width:18px;height:18px}
+  .side-link small{display:block;color:var(--muted);font-weight:600;font-size:.78rem;margin-top:2px}
+
+  /* ---------- Simple pages / lists ---------- */
+  .page-card{background:var(--surface);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow);padding:24px 20px;max-width:760px}
+  @media(min-width:700px){ .page-card{padding:32px 36px} }
+  .page-card h1{font-size:clamp(1.4rem,4.4vw,1.9rem);font-weight:800}
+  .page-card h2{font-size:1.12rem;font-weight:800;margin:24px 0 4px}
+  .page-card p,.page-card li{color:var(--muted)}
+  .page-card p{margin:8px 0}
+  .page-card ul{padding-left:20px;margin:6px 0}
+  .page-card b{color:var(--ink)}
+  .updated{font-size:.84rem;font-weight:700;color:var(--teal-ink);margin-top:8px}
+  .menu-list{display:grid;gap:10px;max-width:640px}
+  .menu-item{
+    display:flex;align-items:center;gap:13px;background:var(--surface);border:1px solid var(--border);
+    border-radius:var(--radius);padding:15px 16px;box-shadow:var(--shadow);font-weight:800;min-height:60px;
+  }
+  .menu-item .g-ic{width:40px;height:40px}
+  .menu-item small{display:block;color:var(--muted);font-weight:600;font-size:.83rem}
+  .menu-item .chev{margin-left:auto;color:var(--muted)}
+  .empty{
+    text-align:center;background:var(--surface);border:1.5px dashed var(--border);border-radius:20px;
+    padding:42px 22px;color:var(--muted);
+  }
+  .empty svg{width:52px;height:52px;color:var(--muted);opacity:.6}
+  .empty h2{color:var(--ink);font-size:1.2rem;margin:12px 0 4px}
+  .empty p{margin:0 auto;max-width:30em}
+  .btn-primary{
+    display:inline-flex;align-items:center;gap:8px;margin-top:18px;background:var(--orange);color:#fff;
+    font-weight:800;padding:12px 22px;border-radius:12px;min-height:48px;border:0;
+  }
+  .page-title{font-size:clamp(1.5rem,5vw,2rem);font-weight:800;letter-spacing:-.015em}
+  .page-sub{color:var(--muted);margin:8px 0 0;max-width:40em}
+  .search-page-field{
+    display:flex;align-items:center;gap:9px;background:var(--surface);border:1.5px solid var(--border);
+    border-radius:14px;padding:0 15px;min-height:54px;box-shadow:var(--shadow);margin-top:18px;
+  }
+  .search-page-field:focus-within{border-color:var(--teal)}
+  .search-page-field svg{width:21px;height:21px;color:var(--muted);flex:none}
+  .search-page-field input{border:0;outline:0;background:transparent;flex:1;min-width:0;font:inherit;font-weight:600;color:var(--ink);height:54px}
+  .result-count{color:var(--muted);font-weight:700;font-size:.9rem;margin:16px 0 12px}
+
+  /* ---------- Footer ---------- */
+  footer.site{margin-top:40px;background:var(--navy);color:#c4dcee}
+  .foot-in{padding:30px 16px 26px;max-width:1080px;margin:0 auto}
+  .foot-grid{display:grid;gap:22px}
+  @media(min-width:760px){ .foot-grid{grid-template-columns:1.4fr 1fr 1fr} }
+  footer.site h3{color:#fff;font-size:.95rem;font-weight:800;margin-bottom:10px}
+  footer.site a{display:block;padding:6px 0;font-weight:600;font-size:.93rem;color:#c4dcee}
+  footer.site a:hover{color:#fff}
+  .foot-about p{margin:8px 0 0;font-size:.92rem;max-width:30em}
+  .foot-base{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:24px;padding-top:16px;
+    display:flex;flex-wrap:wrap;gap:8px 20px;justify-content:space-between;font-size:.85rem;color:#8fb0cc;
+  }
+
+  /* ---------- Bottom navigation (app style) ---------- */
+  nav.bottom{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    background:color-mix(in srgb,var(--surface) 92%,transparent);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-top:1px solid var(--border);
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  nav.bottom .bn-in{max-width:560px;margin:0 auto;display:grid;grid-template-columns:repeat(5,1fr);height:var(--nav-h)}
+  nav.bottom a{
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;
+    font-size:.72rem;font-weight:800;color:var(--muted);min-height:48px;position:relative;
+  }
+  nav.bottom a svg{width:23px;height:23px}
+  nav.bottom a.active{color:var(--teal-ink)}
+  nav.bottom a.active::before{
+    content:"";position:absolute;top:0;width:34px;height:3px;border-radius:0 0 4px 4px;background:var(--orange);
+  }
+  .bn-badge{
+    position:absolute;top:7px;left:calc(50% + 4px);min-width:18px;height:18px;padding:0 5px;
+    border-radius:999px;background:#e0245e;color:#fff;font-size:.66rem;font-weight:800;
+    display:grid;place-items:center;
+  }
+  .bn-badge[hidden]{display:none}
+  @media(min-width:860px){ nav.bottom{display:none} body{padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))} }
+  @media(prefers-reduced-motion:reduce){ *{transition:none!important;scroll-behavior:auto!important} }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#/" aria-label="TechFixDaily home">
+      <span class="logo-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4.5 4.5 0 0 0-6 6L3 18l3 3 5.7-5.7a4.5 4.5 0 0 0 6-6L14 13l-3-3 3.7-3.7z"/></svg>
+      </span>
+      <span>
+        <span class="logo-name">TechFix<em>Daily</em></span>
+        <span class="logo-tag">Roz ke tech masail, asaan hal</span>
+      </span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/categories" data-nav="categories">Categories</a>
+      <a href="#/favorites" data-nav="favorites">Favorites</a>
+      <a href="#/page/about" data-nav="about">About</a>
+      <a href="#/page/contact" data-nav="contact">Contact</a>
+    </nav>
+    <a class="icon-btn" href="#/search" aria-label="Search guides">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+    </a>
+  </div>
+</header>
+
+<main id="view" class="wrap" aria-live="polite"></main>
+
+<footer class="site">
+  <div class="foot-in">
+    <div class="foot-grid">
+      <div class="foot-about">
+        <h3>TechFixDaily</h3>
+        <p>Pakistan ke aam users ke liye roz ke tech masail ke asaan, step-by-step hal — Roman Urdu mein, bina mushkil English ke. Android, iPhone, Windows, Wi-Fi aur WhatsApp ki mukammal guides.</p>
+        <a href="mailto:hassanmirxa41@gmail.com">hassanmirxa41@gmail.com</a>
+      </div>
+      <nav aria-label="Categories">
+        <h3>Categories</h3>
+        <a href="#/category/android">Android</a>
+        <a href="#/category/iphone">iPhone</a>
+        <a href="#/category/windows">Windows / Laptop</a>
+        <a href="#/category/wifi">Wi-Fi / Internet</a>
+        <a href="#/category/whatsapp">WhatsApp</a>
+        <a href="#/category/apps">Apps &amp; Settings</a>
+      </nav>
+      <nav aria-label="Policy pages">
+        <h3>Zaroori Pages</h3>
+        <a href="#/page/about">About Us</a>
+        <a href="#/page/contact">Contact</a>
+        <a href="#/page/privacy">Privacy Policy</a>
+        <a href="#/page/terms">Terms of Use</a>
+        <a href="#/page/disclaimer">Disclaimer</a>
+        <a href="#/page/dmca">DMCA</a>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <span>© <span id="year">2026</span> TechFixDaily. Tamam haqooq mehfooz hain.</span>
+      <span>Roz ke tech masail, asaan hal.</span>
+    </div>
+  </div>
+</footer>
+
+<nav class="bottom" aria-label="App navigation">
+  <div class="bn-in">
+    <a href="#/" data-bn="home">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10.5 9-7.5 9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+      Home
+    </a>
+    <a href="#/categories" data-bn="categories">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><rect x="13.5" y="13.5" width="7" height="7" rx="2"/></svg>
+      Categories
+    </a>
+    <a href="#/search" data-bn="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+      Search
+    </a>
+    <a href="#/favorites" data-bn="favorites">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4a5.2 5.2 0 0 1 9.3 5.1c-1.8 4.4-9.3 9-9.3 9z"/></svg>
+      Favorites
+      <span class="bn-badge" id="favBadge" hidden>0</span>
+    </a>
+    <a href="#/more" data-bn="more">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      More
+    </a>
+  </div>
+</nav>
+
+<!--
+  ============================================================
+  ADSTERRA AD SLOTS — CODE KAHAN LAGANA HAI
+  Har slot ke bilkul oopar usi slot ka HTML comment mojood hai.
+  Approval ke baad Adsterra dashboard se code le kar mutaliqa
+  placeholder div ki jagah paste karein:
+  1) Home top Banner 728x90 (mobile par 320x50)
+  2) Guide ke darmiyan Native Banner (step 3 ke baad)
+  3) Guide end Banner 300x250
+  4) Sidebar / bottom Banner 300x250
+  ============================================================
+-->
+<!--
+  ============================================================
+  ADSTERRA POPUNDER / SOCIAL BAR — DEFAULT OFF
+  Islami aur family audience ke liye ye formats OFF rakhe gaye hain.
+  Agar kabhi lagana ho to Adsterra dashboard se Popunder / Social Bar
+  ka code le kar is comment ke neeche body ke aakhir mein paste karein.
+  Filhaal koi popunder ya social bar code active nahi hai.
+  ============================================================
+-->
+
+<script>
+"use strict";
+/* ================= Categories ================= */
+var CATEGORIES = [
+  { id:"android",  name:"Android",          desc:"Storage, battery, charging aur phone ke aam masail", tint:"#e3f4ec", ink:"#0a7d5c",
+    icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9h12v9a2 2 0 0 1-2 2h-1v-3M6 9v9a2 2 0 0 0 2 2h1v-3M6 9a6 6 0 0 1 12 0"/><path d="m8.5 3.5 1.6 2.2M15.5 3.5l-1.6 2.2"/><circle cx="9.6" cy="6.4" r=".4" fill="currentColor"/><circle cx="14.4" cy="6.4" r=".4" fill="currentColor"/><path d="M3.5 10.5v5M20.5 10.5v5"/></svg>' },
+  { id:"iphone",   name:"iPhone",           desc:"iOS storage, battery health aur settings ke hal", tint:"#e8ecf3", ink:"#33475f",
+    icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><rect x="7" y="2.5" width="10" height="19" rx="2.6"/><path d="M10.5 5h3M11 18.6h2"/></svg>' },
+  { id:"windows",  name:"Windows / Laptop", desc:"Slow laptop tez karein, screenshot aur Windows tips", tint:"#e2eefb", ink:"#1663b8",
+    icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4.5" width="16" height="11" rx="1.6"/><path d="M2.5 19.5h19l-1.6-3H4.1l-1.6 3z"/></svg>' },
+  { id:"wifi",     name:"Wi-Fi / Internet", desc:"Slow internet, router settings aur password ke hal", tint:"#e0f2f1", ink:"#067a6c",
+    icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M2.5 9.5a15 15 0 0 1 19 0M5.6 13a10.5 10.5 0 0 1 12.8 0M8.8 16.4a6 6 0 0 1 6.4 0"/><circle cx="12" cy="19.6" r="1.15" fill="currentColor" stroke="none"/></svg>' },
+  { id:"whatsapp", name:"WhatsApp",         desc:"Storage full, late messages aur notification fix", tint:"#e2f6e6", ink:"#128c4b",
+    icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 12a8.5 8.5 0 0 1-12.6 7.4L3.5 20.6l1.2-4.2A8.5 8.5 0 1 1 20.5 12z"/><path d="M9 9.2c.3 2.6 3.2 5.5 5.8 5.8l1.2-1.6 2.3 1.1c-.3 1.5-1.6 2.3-3.1 2C10.6 16 8 13.4 7.5 8.8c-.3-1.5.5-2.8 2-3.1l1.1 2.3L9 9.2z" fill="currentColor" stroke="none" opacity=".85"/></svg>' },
+  { id:"apps",     name:"Apps & Settings",  desc:"Mobile data bachayein, battery settings aur app tips", tint:"#fff0e2", ink:"#c25700",
+    icon:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h9M17.5 7H20M4 12h3M11.5 12H20M4 17h11M19.5 17H20"/><circle cx="15.2" cy="7" r="2.2"/><circle cx="9.2" cy="12" r="2.2"/><circle cx="17.2" cy="17" r="2.2"/></svg>' }
+];
+function catById(id){ for(var i=0;i<CATEGORIES.length;i++){ if(CATEGORIES[i].id===id) return CATEGORIES[i]; } return CATEGORIES[0]; }
+
+/* ================= Guides ================= */
+var GUIDES = [
+{
+  id:"android-storage-full", cat:"android", mins:8, level:"Asaan", date:"2026-12-12", popular:true,
+  title:"Phone Ki Storage Full Ho Gayi? Space Khali Karne Ke 8 Asaan Tareeqay",
+  excerpt:"Storage full ka message aa raha hai aur nayi photo ya app download nahi ho rahi? Bina kuch zaroori delete kiye GBs space khali karein — cache, WhatsApp media aur duplicate files se shuru karein.",
+  tags:"storage full space khali memory android gb cache delete photos",
+  intro:"Jab phone ki storage bhar jati hai to sirf photo lena mushkil nahi hota, phone slow bhi ho jata hai, apps update nahi hotin aur WhatsApp par media download ruk jata hai. Achi baat ye hai ke aksar phone mein kai GB fazool data para hota hai — purani downloads, apps ka cache, aur WhatsApp ki woh videos jo aap ne kabhi dekhi bhi nahi. Neeche diye gaye steps tartib se karein, pehle woh jo bilkul safe hain, phir woh jin mein thori tawajjo chahiye. Har step ke baad Settings mein ja kar dekhein kitni space khali hui, taake aap ko andaza ho ke sab se zyada faida kahan se mila.",
+  steps:[
+    {t:"Pehle dekhein space kahan gayi hai", b:"<b>Settings &gt; Storage</b> kholein. Yahan saaf nazar aayega ke Apps, Images, Videos aur System kitni kitni jagah le rahe hain. Aksar log samajhte hain ke photos ne space bhari hai, lekin asal mujrim koi ek app ya WhatsApp hota hai. Ye check karne se aap ka waqt bachega aur aap seedha sahi jagah safai karein ge."},
+    {t:"Bari apps ka cache clear karein", b:"<b>Settings &gt; Apps</b> mein ja kar size ke hisab se sort karein (kuch phones mein Storage wale page par hi apps ki list mil jati hai). Facebook, TikTok, Instagram aur Chrome jaisi apps ka cache aksar 1 GB se zyada ho jata hai. Har bari app khol kar <b>Storage &gt; Clear Cache</b> dabayein. Cache delete karne se aap ka account ya data nahi urta, app sirf dobara load hone mein thora waqt legi."},
+    {t:"Downloads folder saaf karein", b:"File Manager khol kar <b>Downloads</b> folder dekhein. Purani APK files, PDF, aur wohi file jo do teen dafa download ho gayi, yahan pari hoti hain. Jo cheez pehchan mein na aaye ya kaam ki na ho, delete kar dein. Aksar yahin se 500 MB se 2 GB tak space nikal aati hai."},
+    {t:"WhatsApp media manage karein", b:"WhatsApp kholein, <b>Settings &gt; Storage and data &gt; Manage storage</b> par jayein. Yahan <b>\"Larger than 5 MB\"</b> aur <b>\"Forwarded many times\"</b> wale sections mein sab se bari aur fazool videos milti hain. Jo videos aap ne dekh li hain ya jo har group mein aati rehti hain, unhein select karke delete kar dein. Chat ka text mehfooz rahega, sirf media delete hoga."},
+    {t:"Photos ko Google Photos par backup karke free up karein", b:"Agar Google Photos mein backup on hai to app khol kar apni profile photo par tap karein aur <b>\"Free up space\"</b> chalayein. Ye sirf wohi photos phone se hatayega jo pehle se cloud par mehfooz hain. Backup on na ho to pehle Wi-Fi par backup mukammal honay dein, phir ye step karein. Is se aksar kai GB space khali ho jati hai aur photos bhi mehfooz rehti hain."},
+    {t:"Duplicate aur bari files dhoondein", b:"File Manager mein aksar <b>\"Clean\"</b> ya <b>\"Large files\"</b> ka option hota hai. Wahan se duplicate photos, purani screen recordings aur bari videos check karein. Screen recordings khaas tor par chup chaap GBs kha jati hain. Jo zaroori ho use memory card ya computer mein move kar dein, baqi delete kar dein."},
+    {t:"Istemaal na honay wali apps uninstall karein", b:"<b>Settings &gt; Apps</b> mein woh games aur apps dekhein jo mahino se kholi hi nahi. Ek purani game 2 se 4 GB tak le sakti hai. Uninstall karne se pehle ye dekh lein ke us app mein koi zaroori data to nahi. Jo app dobara chahiye ho, woh Play Store se wapas mil jayegi."},
+    {t:"Aakhir mein phone restart karein", b:"Safai ke baad phone ek dafa restart kar lein. Kuch temporary files restart par khud saaf ho jati hain aur storage ka naya hisaab bhi sahi nazar aata hai. Koshish karein ke hamesha kam az kam 2 se 3 GB space khali rakhein, is se phone tez bhi rehta hai aur update bhi asaani se ho jata hai."}
+  ],
+  warning:"\"Clear Data\" aur \"Clear Cache\" mein farq hai. Clear Cache safe hai, lekin Clear Data dabane se app ka sara data, login aur settings delete ho jati hain. Safai ke doran sirf Clear Cache use karein, aur photos delete karne se pehle backup zaroor check kar lein.",
+  still:[
+    "Agar System khud 20 GB se zyada le raha hai to phone update check karein — purana update adhoora para ho sakta hai.",
+    "Memory card lag sakta hai to photos aur videos card par move kar dein, apps phone mein hi rakhein.",
+    "Factory reset aakhri hal hai; pehle mukammal backup lein, phir hi ye step sochein."
+  ]
+},
+{
+  id:"mobile-data-jaldi-khatam", cat:"apps", mins:6, level:"Asaan", date:"2026-12-10", popular:true,
+  title:"Mobile Data Jaldi Khatam Ho Jata Hai? Apps Ka Data Rokne Ke Tareeqay",
+  excerpt:"Package lagate hi data khatam? Background mein chalne wali apps chup chaap MB kha rahi hoti hain. Dekhein kaun si app kitna data le rahi hai aur use kaise rokein.",
+  tags:"mobile data package khatam background data saver apps internet mb",
+  intro:"Pakistan mein aksar log mahana package lagate hain aur woh do hafton mein hi khatam ho jata hai, halanke istemaal utna zyada nahi hota. Wajah ye hai ke bohat si apps background mein khud bakhud videos load karti hain, photos sync karti hain aur updates download karti rehti hain — aap ko khabar bhi nahi hoti. Khushi ki baat ye hai ke Android mein har app ka data alag se control kiya ja sakta hai. Neeche ke steps se aap pehle mujrim app pakrein ge, phir us ka data band ya mehdood kar dein ge, aur aakhir mein poore phone par Data Saver laga kar package ko dugna chalayein ge.",
+  steps:[
+    {t:"Dekhein kaun si app kitna data kha rahi hai", b:"<b>Settings &gt; Network &amp; internet &gt; Data usage</b> (kuch phones mein <b>Connections &gt; Data usage</b>) kholein. Yahan apps ki list data ke hisab se lagi hogi. Aksar TikTok, Facebook, Instagram aur YouTube sab se oopar hotay hain, lekin kabhi kabhi koi choti si app bhi hairan kun tor par zyada data le rahi hoti hai. Pehle ye list dekhna sab se zaroori hai."},
+    {t:"Background data band karein", b:"Jo app zyada data le rahi hai, us par tap karein aur <b>\"Allow background data usage\"</b> ya <b>\"Background data\"</b> ko off kar dein. Is ke baad woh app sirf tab data istemaal karegi jab aap use khud kholein ge. WhatsApp jaisi zaroori apps ka background data band na karein, warna messages late aayein ge."},
+    {t:"Data Saver on karein", b:"<b>Settings &gt; Network &amp; internet &gt; Data Saver</b> ko on kar dein. Ye poore phone par background data rok deta hai. Phir <b>\"Unrestricted data\"</b> wali list mein sirf WhatsApp aur woh apps rakhein jin ke notifications foran chahiyein. Ye ek setting package ki zindagi mein wazeh farq dalti hai."},
+    {t:"Apps ke andar video autoplay band karein", b:"Facebook aur Instagram ki settings mein ja kar <b>Media</b> ya <b>Videos</b> ke section mein autoplay ko <b>\"Never\"</b> ya <b>\"Wi-Fi only\"</b> par kar dein. TikTok mein <b>Settings &gt; Data Saver</b> on karein, is se video quality thori kam hogi lekin data bohat bachega. YouTube mein bhi <b>Settings &gt; Video quality preferences</b> mein mobile data par quality 360p ya 480p rakhein."},
+    {t:"Auto-download aur updates Wi-Fi par rakhein", b:"Play Store kholein, profile par tap karke <b>Settings &gt; Network preferences &gt; Auto-update apps</b> ko <b>\"Over Wi-Fi only\"</b> kar dein. WhatsApp mein <b>Settings &gt; Storage and data</b> mein ja kar mobile data par media auto-download band kar dein, taake videos sirf tap karne par download hon. Google Photos ka backup bhi sirf Wi-Fi par rakhein."},
+    {t:"Data warning aur limit lagayein", b:"<b>Data usage</b> wale page par <b>\"Data warning\"</b> apne package ke 80 feesad par aur <b>\"Data limit\"</b> poore package par laga dein. Is tarah package khatam honay se pehle phone khud aap ko khabardar kar dega aur achanak balance katne se bach jayein ge. Package ki tareekh ke hisab se <b>billing cycle</b> ki date bhi set kar lein taake hisaab sahi rahe."}
+  ],
+  warning:null,
+  still:[
+    "Agar koi app band karne ke bawajood data le rahi hai to use uninstall karke Play Store se dobara install karein, kabhi kabhi kharab update ye masla karti hai.",
+    "Hotspot on reh jaye to data bohat tez khatam hota hai — istemaal ke baad hotspot band karna aadat bana lein.",
+    "Apne network ki app (My Zong, My Telenor, Jazz World waghera) se roz ka istemaal check karte rahein taake pata chale data kis din zyada laga."
+  ]
+},
+{
+  id:"whatsapp-storage-full", cat:"whatsapp", mins:5, level:"Asaan", date:"2026-12-08", popular:true,
+  title:"WhatsApp Par Storage Full Ka Message? Ye Hal Azmayein",
+  excerpt:"WhatsApp khul nahi raha ya media download nahi ho raha? Manage Storage se bari videos aur forwarded media saaf karke masla hal karein, chats delete kiye baghair.",
+  tags:"whatsapp storage full media download nahi manage storage videos delete",
+  intro:"WhatsApp ka storage full wala message aksar us waqt aata hai jab phone mein jagah kam reh jati hai, aur is ki sab se bari wajah WhatsApp ke apne folders mein jama honay wali videos hoti hain. Har group mein aane wali videos, status ki files aur forwarded clips mil kar kai GB bana lete hain. Bohat se log ghabra kar poori chats delete kar dete hain, halanke is ki zaroorat nahi. WhatsApp ke andar hi ek Manage Storage ka tool hai jo batata hai ke kaun si chat aur kaun si file sab se zyada jagah le rahi hai. Neeche ke steps se aap sirf fazool media saaf karein ge, aap ki chats aur zaroori photos mehfooz rahein gi.",
+  steps:[
+    {t:"Manage Storage kholein", b:"WhatsApp kholein aur <b>Settings &gt; Storage and data &gt; Manage storage</b> par jayein. Oopar aap ko nazar aayega ke WhatsApp kul kitni jagah le raha hai. Neeche chats ki list size ke hisab se lagi hogi — sab se oopar wali chat hi sab se zyada jagah le rahi hai, aksar koi bara family ya doston wala group."},
+    {t:"Bari files pehle saaf karein", b:"<b>\"Larger than 5 MB\"</b> wale section mein woh videos hain jo sab se zyada jagah leti hain. Inhein khol kar dekhein, jo dekh li hain ya jo aam forwarded clips hain, unhein select karke delete kar dein. Sirf is ek section ki safai se aksar 1 se 3 GB tak space khali ho jati hai."},
+    {t:"Forwarded many times wala media hatayein", b:"<b>\"Forwarded many times\"</b> mein wohi videos aur photos hoti hain jo har group mein ghoomti rehti hain. Ye taqreeban hamesha fazool hoti hain. Inhein select karke delete kar dein. Is se kisi ki chat ka text delete nahi hota, sirf wohi media aap ke phone se hat jata hai."},
+    {t:"Bari chats ki media saaf karein", b:"List mein sab se bari chat kholein. Yahan us chat ki tamam photos aur videos size ke hisab se nazar aayein gi. Jo zaroori nahi, select karke delete karein. Agar kisi chat ki koi photo mehfooz rakhni hai to pehle use gallery mein save ya star kar lein, phir baqi saaf kar dein."},
+    {t:"Auto-download band karein taake masla dobara na ho", b:"<b>Settings &gt; Storage and data</b> mein ja kar <b>\"When using mobile data\"</b> aur <b>\"When connected on Wi-Fi\"</b> dono mein videos ka auto-download band kar dein. Ab video sirf tab download hogi jab aap khud tap karein ge. Ye ek setting aindah storage bharne se bohat bachati hai."},
+    {t:"Phone mein bhi thori jagah khali karein", b:"Agar phone ki kul storage hi bhari hui hai to sirf WhatsApp saaf karna kafi nahi hoga. <b>Settings &gt; Storage</b> mein ja kar cache aur downloads bhi saaf karein. WhatsApp ko theek chalne ke liye kam az kam 1 GB khali jagah chahiye hoti hai. Jagah khali honay ke baad WhatsApp band karke dobara kholein, message ghayab ho jayega."}
+  ],
+  warning:"Manage Storage se media delete karne par woh photo ya video chat mein bhi nazar nahi aayegi, aur agar backup mein bhi nahi hai to wapas nahi milegi. Zaroori family photos pehle gallery ya Google Photos mein save kar lein, phir delete karein.",
+  still:[
+    "Agar space honay ke bawajood message aa raha hai to WhatsApp ko Play Store se update karein, purani version mein ye ghalti aam thi.",
+    "Phone restart karke dekhein, kabhi kabhi storage ka hisaab refresh honay se masla hal ho jata hai.",
+    "Chat backup Google Drive par le kar WhatsApp reinstall karna aakhri hal hai — backup ke baghair ye bilkul na karein."
+  ]
+},
+{
+  id:"phone-garam-hota-hai", cat:"android", mins:7, level:"Asaan", date:"2026-12-06", popular:false,
+  title:"Phone Garam (Heat) Hota Hai? 7 Wajah Aur Un Ka Hal",
+  excerpt:"Phone haath mein garam lagta hai, charging par ya game khelte hue? Garmi battery ki sab se bari dushman hai. Ye 7 wajah check karein aur phone ko thanda rakhein.",
+  tags:"phone garam heat overheat battery garam charging game",
+  intro:"Thora garam hona har phone ke liye aam baat hai, khaas tor par charging, gaming ya video call ke doran. Lekin agar phone itna garam ho jaye ke haath mein pakarna mushkil ho, screen ki roshni khud kam ho jaye ya charging ruk jaye, to ye ishara hai ke kuch ghalat hai. Zyada garmi battery ki umar kam karti hai aur waqt ke saath phone slow bhi ho jata hai. Pakistan ki garmi mein ye masla aur barh jata hai, khaas tor par jab phone dhoop mein ya gaari ke dashboard par para ho. Neeche saat aam wajah aur un ke hal diye gaye hain — aksar masla pehli teen wajah mein se hi koi ek hoti hai.",
+  steps:[
+    {t:"Cover utaar kar check karein", b:"Mota ya band cover garmi ko bahar nikalne nahi deta. Agar phone garam ho raha hai to cover utaar kar kuch dair istemaal karein. Farq mehsoos ho to halka aur hawa-daar cover istemaal karein, khaas tor par charging aur gaming ke waqt cover utaar dena behtar hai."},
+    {t:"Charging ke doran istemaal kam karein", b:"Charge karte hue game khelna ya video dekhna phone ko dugna garam karta hai, kyunke battery ek hi waqt mein charge bhi ho rahi hoti hai aur kharch bhi. Charging ke waqt phone ko thandi jagah par rakhein, takiye ya bistar par rakh kar charge na karein, aur mumkin ho to istemaal rok dein."},
+    {t:"Background apps band karein", b:"Bohat si apps background mein chalti rehti hain aur processor ko masroof rakhti hain. Recent apps wali screen se woh apps band kar dein jo istemaal mein nahi. <b>Settings &gt; Battery</b> mein dekhein kaun si app sab se zyada battery le rahi hai — aksar wohi app garmi ki wajah bhi hoti hai. Aisi app ko update karein ya uninstall kar dein."},
+    {t:"Screen brightness aur refresh rate kam karein", b:"Poori brightness par screen bohat garmi paida karti hai. Auto-brightness on rakhein aur dhoop ke ilawa brightness darmiyani rakhein. Agar phone mein 120Hz refresh rate hai aur phone garam hota hai to <b>Settings &gt; Display</b> mein use 60Hz par kar ke dekhein, farq wazeh mehsoos hoga."},
+    {t:"Kamzor signal bhi wajah hai", b:"Jahan mobile signal kamzor ho, wahan phone signal dhoondne mein zyada taaqat lagata hai aur garam ho jata hai. Aisi jagah par agar Wi-Fi dastiyab hai to aeroplane mode on karke Wi-Fi chala lein, ya mobile data band kar dein. Lambi video call kamzor signal par karna bhi phone ko bohat garam karta hai."},
+    {t:"Software update aur cache check karein", b:"Purana software ya kharab update bhi garmi ki wajah ban sakta hai. <b>Settings &gt; Software update</b> mein ja kar update check karein. Is ke ilawa jo app sab se zyada battery le rahi hai, us ka cache <b>Settings &gt; Apps &gt; Storage &gt; Clear Cache</b> se saaf kar dein. Update ke foran baad ek do din phone thora garam reh sakta hai, ye aam baat hai."},
+    {t:"Dhoop aur garam jagah se bachayein", b:"Phone ko dhoop mein, gaari ke andar ya garam satah par kabhi na chhorein. Agar phone bohat garam ho jaye to use band karke thandi, saaya-daar jagah par rakhein. Fridge mein rakhna ya geela kapra lagana ghalat hai, is se andar nami ja sakti hai. Thanda honay ke baad hi dobara charge karein."}
+  ],
+  warning:"Agar battery phool gayi hai, phone ki screen ubhar rahi hai ya peeche ka cover khul raha hai to phone foran istemaal band kar dein aur charge bilkul na karein. Phooli hui battery khatarnak ho sakti hai, use kisi achi repair shop se badalwayein.",
+  still:[
+    "Agar phone bina istemaal ke bhi garam rehta hai to koi app background mein phansi hui hai — phone restart karke dekhein.",
+    "Duplicate ya sasta charger bhi garmi ki bari wajah hai, hamesha asal ya achi company ka charger istemaal karein.",
+    "Sab kuch karne ke baad bhi masla rahe to battery kamzor ho chuki ho sakti hai, service centre se battery health check karwayein."
+  ]
+}
+,
+{
+  id:"wifi-password-bhool-gaye", cat:"wifi", mins:6, level:"Asaan", date:"2026-12-04", popular:true,
+  title:"Wi-Fi Password Bhool Gaye? Windows Aur Android Par Kaise Dekhein",
+  excerpt:"Ghar ka Wi-Fi password yaad nahi aur naye phone par lagana hai? Jo device pehle se connected hai, wahi password dikha sakta hai — Windows, Android aur router, teeno tareeqay.",
+  tags:"wifi password bhool gaye show password windows android router qr code",
+  intro:"Wi-Fi password bhool jana bohat aam hai, khaas tor par jab password kisi aur ne lagaya ho ya bohat arsa pehle set kiya gaya ho. Achi khabar ye hai ke agar koi ek device — laptop ya phone — pehle se us Wi-Fi se connected hai, to password wahi se dekha ja sakta hai, router reset kiye baghair. Neeche teeno tareeqay diye gaye hain: Windows laptop se, Android phone se, aur aakhir mein router ke zariye. Pehle do tareeqay sab se asaan hain aur do minute se kam lagte hain. Note karein ke ye tareeqay sirf usi Wi-Fi ke liye hain jis se aap ka device pehle se connected hai ya kabhi connect ho chuka hai.",
+  steps:[
+    {t:"Windows 11 par saved password dekhein", b:"Laptop par <b>Settings &gt; Network &amp; internet &gt; Wi-Fi</b> kholein, phir <b>\"Manage known networks\"</b> par click karein. Apne Wi-Fi ke naam par click karein aur <b>\"View Wi-Fi security key\"</b> ke saamne <b>View</b> dabayein. Windows aap se laptop ka PIN ya password mangega, woh dalte hi Wi-Fi password saaf nazar aa jayega. Ye wohi password hai jo naye device par lagana hai."},
+    {t:"Windows 10 par password dekhein", b:"<b>Settings &gt; Network &amp; Internet &gt; Wi-Fi &gt; Change adapter options</b> kholein. Wi-Fi par right-click karke <b>Status &gt; Wireless Properties &gt; Security</b> tab par jayein. <b>\"Show characters\"</b> par tick lagate hi password nazar aa jayega. Agar tick lagane par admin password mange to wohi dal dein jo laptop login ke liye istemaal hota hai."},
+    {t:"Android phone par QR code se password dekhein", b:"Jo phone pehle se connected hai, us mein <b>Settings &gt; Wi-Fi</b> kholein aur connected network ke naam par tap karein. <b>\"Share\"</b> ya QR code wala option dabayein, phone ka lock kholne ke baad QR code ke neeche password likha nazar aayega. Naya phone is QR code ko scan karke baghair type kiye connect bhi ho sakta hai — mehmaan ko password batane ka ye sab se asaan tareeqa hai."},
+    {t:"Purane Android par saved networks dekhein", b:"Kuch phones mein <b>Settings &gt; Wi-Fi &gt; Saved networks</b> mein purane tamam networks ki list hoti hai. Kisi bhi saved network par tap karke Share dabane se us ka password dekha ja sakta hai, chahe aap is waqt us se connected na hon. Ye tareeqa tab kaam aata hai jab aap kisi aur jagah ke Wi-Fi ka password dobara chahte hon."},
+    {t:"Router ke sticker par dekhein", b:"Agar password kabhi badla hi nahi gaya to woh router ke neeche lage sticker par likha hota hai — aksar <b>\"Wi-Fi Password\"</b>, <b>\"WPA Key\"</b> ya <b>\"PIN\"</b> ke naam se. PTCL, StormFiber aur doosri companies ke routers par ye sticker lazmi hota hai. Password dalte waqt bare aur chhote haroof ka khayal rakhein, kyunke Wi-Fi password case-sensitive hota hai."},
+    {t:"Password mil jaye to mehfooz jagah likh lein", b:"Password milte hi use phone ke notes ya ghar ki diary mein likh lein taake dobara ye masla na ho. Agar password bohat mushkil hai to router ki settings se use asaan lekin mehfooz password mein badla ja sakta hai — aisa password rakhein jo aap ko yaad rahe lekin doosra andaza na laga sake, masalan koi jumla aur number mila kar."}
+  ],
+  warning:"Router ka reset button dabane se password samait tamam settings khatam ho jati hain aur internet band ho sakta hai jab tak dobara setup na ho. Reset sirf tab karein jab koi device connected na ho aur sticker wala password bhi kaam na kare — aur behtar hai ke pehle apni internet company ki helpline par call kar lein.",
+  still:[
+    "Agar koi device connected nahi aur sticker wala password bhi nahi chal raha to internet company ki helpline par call karein, woh phone par password reset karwa dein ge.",
+    "Password sahi dalne par bhi connect na ho to phone mein us network ko \"Forget\" karke dobara connect karein.",
+    "Router ki settings kholne ke liye browser mein aksar 192.168.1.1 likha jata hai, lekin wahan ka username password Wi-Fi password se alag hota hai."
+  ]
+},
+{
+  id:"laptop-slow-windows-11", cat:"windows", mins:12, level:"Darmiyana", date:"2026-12-02", popular:true,
+  title:"Laptop Slow Hai? Windows 11 Tez Karne Ke 8 Steps",
+  excerpt:"Laptop on honay mein dair, apps khulne mein waqt? Startup apps, storage aur background programs saaf karke Windows 11 ko wazeh tor par tez karein — bina koi software khareede.",
+  tags:"laptop slow windows 11 tez startup apps storage ram speed",
+  intro:"Laptop ka waqt ke saath slow hona aam baat hai, lekin aksar wajah hardware nahi hoti — wajah woh apps hoti hain jo har dafa laptop on hotay hi khud chal parti hain, bhari hui storage, aur purane updates. Bohat se log foran naya laptop ya RAM khareedne ka sochte hain, halanke pehle ye muft wale steps azma lene chahiyein. Neeche diye gaye aath steps tartib se karein, har step ke baad farq mehsoos hoga. Ye tamam settings Windows 11 ke andar mojood hain, koi alag cleaner software download karne ki zaroorat nahi — asal mein aise softwares aksar laptop ko aur slow kar dete hain.",
+  steps:[
+    {t:"Startup apps band karein", b:"<b>Settings &gt; Apps &gt; Startup</b> kholein. Yahan woh apps hain jo laptop on hotay hi khud chal parti hain. Jo apps roz nahi chahiyein — masalan Spotify, Skype, Adobe ke helpers — unhein <b>Off</b> kar dein. Sirf antivirus aur zaroori cheezein on rakhein. Is ek step se laptop on honay ka waqt aksar aadha reh jata hai."},
+    {t:"Storage khali karein", b:"<b>Settings &gt; System &gt; Storage</b> mein dekhein kitni jagah bachi hai. Agar drive 90 feesad se zyada bhari hai to Windows slow ho jata hai. <b>\"Cleanup recommendations\"</b> chalayein, temporary files aur Recycle Bin saaf karein. Downloads folder mein pari purani bari files aur videos delete ya external drive mein move kar dein. Koshish karein ke kam az kam 20 GB jagah khali rahe."},
+    {t:"Background apps mehdood karein", b:"<b>Settings &gt; Apps &gt; Installed apps</b> mein ja kar jo apps istemaal nahi hotin, un ke saamne teen dots par click karke <b>Advanced options</b> mein <b>\"Background apps permissions\"</b> ko <b>Never</b> kar dein. Jo apps bilkul kaam ki nahi, unhein uninstall hi kar dein — khaas tor par woh jo laptop ke saath pehle se aayi theen aur kabhi kholi nahi."},
+    {t:"Visual effects kam karein", b:"Start menu mein <b>\"Adjust the appearance and performance of Windows\"</b> search karke kholein aur <b>\"Adjust for best performance\"</b> select kar dein. Is se animations aur saaye band ho jayein ge aur purana laptop wazeh tor par tez mehsoos hoga. Agar look zyada saada lage to <b>\"Smooth edges of screen fonts\"</b> wala option wapas on kar lein."},
+    {t:"Power mode Performance par rakhein", b:"<b>Settings &gt; System &gt; Power &amp; battery</b> mein <b>Power mode</b> ko <b>\"Best performance\"</b> par kar dein, khaas tor par jab laptop charger par laga ho. Battery par chalte hue ye mode battery zyada khayega, is liye safar mein wapas <b>Balanced</b> kar lein. Bohat se laptops default mein battery bachane ke chakkar mein slow chalte hain."},
+    {t:"Windows aur drivers update karein", b:"<b>Settings &gt; Windows Update</b> mein ja kar tamam updates install karein aur laptop restart karein. <b>\"Advanced options &gt; Optional updates\"</b> mein driver updates bhi check kar lein. Purana graphics ya chipset driver bhi slow honay aur hang honay ki aam wajah hai. Update ke doran laptop charger par lagaye rakhein."},
+    {t:"Browser ke tabs aur extensions saaf karein", b:"Chrome ya Edge mein khule darjanon tabs RAM kha jate hain. Jo tabs kaam ke nahi, band kar dein, aur browser ki settings mein <b>\"Memory Saver\"</b> ya <b>\"Sleeping tabs\"</b> on kar dein. Woh extensions bhi hata dein jo istemaal nahi hotin. Aksar laptop slow nahi hota, sirf browser bhari hota hai."},
+    {t:"Restart ki aadat banayein", b:"Bohat se log laptop ko hafton sirf sleep par rakhte hain, kabhi band nahi karte. Haftay mein kam az kam do dafa <b>Restart</b> karein — Shut down se zyada Restart faida deta hai kyunke ye tamam programs aur updates ko saaf suthra dobara shuru karta hai. Ye choti si aadat bohat se hang aur slow masail khatam kar deti hai."}
+  ],
+  warning:"Internet par milne wale \"PC Cleaner\" aur \"Speed Booster\" softwares se bachein. In mein se aksar khud laptop ko slow karte hain, ads dikhate hain ya paisay mangte hain. Windows ke andar ke tools hi kafi hain.",
+  still:[
+    "Agar laptop mein abhi tak purani hard disk (HDD) hai to SSD lagwana sab se bara farq dalta hai — ye ek dafa ka kharcha hai lekin laptop naya jaisa ho jata hai.",
+    "RAM 4 GB hai to 8 GB karwane se browser aur apps bohat behtar chalti hain.",
+    "Laptop bohat garam hota hai aur fan tez chalta hai to andar dust saaf karwana aur thermal paste badalwana kisi achi shop se karwayein."
+  ]
+},
+{
+  id:"phone-charge-nahi-hota", cat:"android", mins:7, level:"Asaan", date:"2026-11-30", popular:false,
+  title:"Phone Charge Nahi Hota Ya Slow Charge Hota Hai? Ye Check Karein",
+  excerpt:"Charger lagane par bhi percentage nahi barhta? Aksar masla cable, port ki gandagi ya adapter ka hota hai, battery ka nahi. Tartib se ye check karein.",
+  tags:"charging slow charge nahi hota cable port adapter battery",
+  intro:"Phone ka charge na hona ya bohat slow charge hona pareshan kun hai, khaas tor par jab battery khatam honay wali ho. Log foran battery kharab samajh kar repair shop bhaagte hain, lekin tajurba ye hai ke aksar masla cable, charger ya charging port mein jami hui gandagi ka hota hai — ye teeno cheezein ghar par hi check ho sakti hain. Neeche steps usi tartib mein diye gaye hain jis tartib mein check karna chahiye: pehle sab se asaan aur aam wajah, phir settings, aur aakhir mein woh ishare jin par repair zaroori hai. Har step ke baad do teen minute charge karke percentage dekhein.",
+  steps:[
+    {t:"Doosri cable aur adapter azmayein", b:"Sab se pehle kisi aur ki asal cable aur adapter se charge karke dekhein. Sasti duplicate cables andar se toot jati hain aur slow charge karti hain, halanke bahar se theek lagti hain. Agar doosri cable se charge tez ho jaye to masla mil gaya — hamesha achi company ki cable istemaal karein, ye battery ki sehat ke liye bhi behtar hai."},
+    {t:"Charging port saaf karein", b:"Phone band karke charging port mein torch se dekhein. Jeb ki rooi aur dust port mein jam jati hai, jis se cable poori andar nahi jati aur charge ruk ruk kar hota hai. Lakri ki toothpick ya naram brush se aahista se gandagi bahar nikalein. Lohe ki sui ya pin bilkul na istemaal karein, andar ke pins kharab ho sakte hain."},
+    {t:"Wall socket se charge karein", b:"Laptop ya computer ke USB port se charge bohat slow hota hai kyunke wahan taaqat kam milti hai. Hamesha deewar wale socket aur munasib adapter se charge karein. Agar extension board ya multi-plug purana hai to seedha deewar ke socket mein laga kar bhi azma lein, kabhi kabhi masla wahi hota hai."},
+    {t:"Charging ke doran phone istemaal na karein", b:"Game, video ya video call ke doran battery jitni charge hoti hai, taqreeban utni hi kharch bhi ho jati hai, is liye percentage barhta nazar nahi aata. Charge karte waqt phone ko chor dein, ya kam az kam bhari apps band kar dein. Cover utaar dene se garmi kam hogi aur charging bhi behtar hogi, kyunke garam phone khud charging slow kar deta hai."},
+    {t:"Fast charging setting check karein", b:"Kuch phones mein <b>Settings &gt; Battery</b> ke andar <b>\"Fast charging\"</b> ka option hota hai jo band ho sakta hai. Use on kar dein. Ye bhi yaad rakhein ke fast charging ke liye adapter aur cable dono ka fast charging support karna zaroori hai — sirf cable tez honay se kaam nahi banta."},
+    {t:"Software update aur restart karein", b:"Kabhi kabhi software ki ghalti se battery ka percentage ghalat nazar aata hai ya charging ruk jati hai. Phone restart karein aur <b>Settings &gt; Software update</b> mein update check karein. Agar phone bilkul on nahi ho raha to charger laga kar power button 15 se 20 second tak dabaye rakhein, aksar phone jaag jata hai."},
+    {t:"Battery ki sehat dekhein", b:"Agar phone do saal se zyada purana hai aur battery jaldi khatam bhi hoti hai aur slow charge bhi, to battery kamzor ho chuki ho sakti hai. Kuch phones mein <b>Settings &gt; Battery</b> mein battery health nazar aati hai. Battery badalwana aam tor par mehenga nahi hota aur phone ki zindagi barh jati hai."}
+  ],
+  warning:"Agar battery phool gayi hai, phone garam ho kar band ho jata hai, ya charging ke doran jalne ki boo aati hai to charger foran nikal dein aur phone istemaal na karein. Aisi battery khatarnak hoti hai — use sirf kisi mustanad service centre se badalwayein.",
+  still:[
+    "Cable lagane par phone kabhi charge hota hai kabhi nahi, to port kharab ho sakta hai — ye repair shop ka kaam hai, khud kholne ki koshish na karein.",
+    "Wireless charging wala phone hai to us se azma kar dekhein, is se pata chalega masla port ka hai ya battery ka.",
+    "Paani girne ke baad charging ka masla aaya hai to phone ko chawal mein rakhne ke bajaye jald az jald service centre le jayein."
+  ]
+},
+{
+  id:"whatsapp-messages-late", cat:"whatsapp", mins:6, level:"Asaan", date:"2026-11-28", popular:false,
+  title:"WhatsApp Messages Late Aate Hain? Notification Fix Karein",
+  excerpt:"Message tab aata hai jab WhatsApp kholein? Battery saver aur background restrictions notifications rok deti hain. Ye settings theek karein, messages foran aayein ge.",
+  tags:"whatsapp messages late notification nahi aati background battery saver",
+  intro:"Ye masla bohat aam hai: koi message bhejta hai, lekin notification tab aati hai jab aap khud WhatsApp kholte hain — kabhi kabhi ghanton baad. Aksar log samajhte hain ke internet slow hai, lekin asal wajah phone ki battery bachane wali settings hoti hain. Bohat se Android phones, khaas tor par saste models, background apps ko band kar dete hain taake battery bache, aur WhatsApp bhi unhi mein phans jata hai. Is ke ilawa Data Saver, notification permission aur ghalat time settings bhi wajah ban sakti hain. Neeche ke steps tartib se karein, aksar pehle do steps se hi masla hal ho jata hai.",
+  steps:[
+    {t:"WhatsApp ko battery restriction se bahar karein", b:"<b>Settings &gt; Apps &gt; WhatsApp &gt; Battery</b> kholein aur <b>\"Unrestricted\"</b> ya <b>\"Allow background activity\"</b> select karein. Kuch phones mein ye option <b>\"Battery optimization\"</b> ke naam se hota hai — wahan WhatsApp ko <b>\"Don't optimize\"</b> par kar dein. Ye sab se ahem step hai, kyunke yahi setting WhatsApp ko sula deti hai."},
+    {t:"Notification permission check karein", b:"<b>Settings &gt; Apps &gt; WhatsApp &gt; Notifications</b> mein ja kar dekhein ke notifications on hain aur <b>\"Message notifications\"</b> bhi on hai. WhatsApp ke andar <b>Settings &gt; Notifications</b> mein bhi <b>\"Use high priority notifications\"</b> on kar dein, is se message screen par foran nazar aayega."},
+    {t:"Data Saver mein WhatsApp ko ijazat dein", b:"Agar Data Saver on hai to woh background data rok deta hai aur messages late aate hain. <b>Settings &gt; Network &amp; internet &gt; Data Saver &gt; Unrestricted data</b> mein ja kar WhatsApp ko on kar dein. Is tarah baqi apps ka data bachega lekin WhatsApp ke messages foran aate rahein ge."},
+    {t:"Auto-start on karein (Xiaomi, Oppo, Vivo waghera)", b:"Xiaomi, Redmi, Oppo, Vivo aur Realme phones mein ek alag <b>\"Auto-start\"</b> ya <b>\"Background start\"</b> ki setting hoti hai. <b>Settings &gt; Apps &gt; WhatsApp</b> mein ja kar <b>Autostart</b> on kar dein. In phones mein ye step na karne se baqi tamam settings ke bawajood messages late aate rehte hain."},
+    {t:"Phone ka time automatic rakhein", b:"Agar phone ka time ya date ghalat hai to WhatsApp ke messages aur notifications mein masla aa sakta hai. <b>Settings &gt; System &gt; Date &amp; time</b> mein <b>\"Set time automatically\"</b> on kar dein. Ye choti si setting kabhi kabhi hairan kun tor par masla hal kar deti hai."},
+    {t:"WhatsApp update karein aur restart karein", b:"Play Store se WhatsApp ko latest version par update karein, purani versions mein notification ke masail aam thay. Phir phone ek dafa restart karein taake tamam settings naye siray se laagu ho jayein. Agar phir bhi masla rahe to WhatsApp ka cache <b>Settings &gt; Apps &gt; WhatsApp &gt; Storage &gt; Clear Cache</b> se saaf karein — is se chats delete nahi hotin."}
+  ],
+  warning:"\"Clear Data\" dabane se WhatsApp logout ho jayega aur chats sirf backup se wapas aayein gi. Notification ke maslay ke liye sirf Clear Cache karein, Clear Data bilkul na dabayein jab tak chat backup mojood na ho.",
+  still:[
+    "Agar sirf Wi-Fi par messages late aate hain to router restart karein aur phone ki Wi-Fi settings mein \"Keep Wi-Fi on during sleep\" ko Always par rakhein.",
+    "Doosra WhatsApp (dual app / clone) istemaal karte hain to us par bhi yehi settings laagu karein, clone apps par masla zyada hota hai.",
+    "Phone mein storage bilkul bhari ho to bhi notifications ruk jati hain — thori jagah khali karke dekhein."
+  ]
+}
+,
+{
+  id:"internet-slow-tez-karein", cat:"wifi", mins:9, level:"Darmiyana", date:"2026-11-26", popular:true,
+  title:"Internet Slow Hai? Router Aur Phone Settings Se Tez Karein",
+  excerpt:"Video ruk ruk kar chalti hai, pages dair se khulte hain? Router ki jagah, channel, DNS aur phone ki settings badal kar internet wazeh tor par tez karein.",
+  tags:"internet slow wifi slow router dns speed tez net",
+  intro:"Internet slow honay par aksar log foran package barhane ka sochte hain, lekin bohat dafa masla package ka nahi hota — masla router ki jagah, purani settings ya phone ki taraf hota hai. Ghar ke ek kamray mein internet tez aur doosray mein slow ho to ye package nahi, signal ka masla hai. Is guide mein pehle ye pehchanna sikhaya gaya hai ke masla asal mein kahan hai, phir router aur phone dono ki woh settings di gayi hain jo waqai farq dalti hain. Koi setting badalne se pehle speed test kar lein taake baad mein farq naap sakain. Browser mein fast.com ya speedtest.net khol kar speed note kar lein.",
+  steps:[
+    {t:"Pehle speed test karke masla pehchanein", b:"Router ke qareeb kharay ho kar speed test karein, phir us kamray mein jahan internet slow lagta hai. Agar qareeb speed theek aur door slow hai to masla signal ka hai. Agar har jagah slow hai to masla router, line ya company ki taraf hai. Ye pehchan aap ko ghalat jagah waqt zaya karne se bachayegi."},
+    {t:"Router ko sahi jagah rakhein", b:"Router ko ghar ke darmiyan mein, oonchi jagah par rakhein — zameen par, almari ke andar ya TV ke peeche rakhne se signal kamzor ho jata hai. Deewarein, khaas tor par concrete ki, signal ko bohat rokti hain. Router ko microwave aur cordless phone se door rakhein, ye bhi signal mein khalal dalte hain. Sirf jagah badalne se aksar speed dugni mehsoos hoti hai."},
+    {t:"Router restart karein", b:"Router ko band karke 30 second intezaar karein, phir on karein. Hafton chalta rehne wala router garam ho kar slow ho jata hai. Haftay mein ek dafa restart karna achi aadat hai. Restart ke baad do teen minute intezaar karke phir speed test karein."},
+    {t:"5GHz band istemaal karein", b:"Agar router dual-band hai to Wi-Fi ke do naam nazar aayein ge, ek ke saath 5G likha hoga. 5GHz par speed zyada milti hai lekin range kam hoti hai, is liye router ke qareeb walay kamron mein 5GHz aur door walay kamron mein aam (2.4GHz) band istemaal karein. Phone ki Wi-Fi settings mein ja kar 5GHz wala network select kar lein."},
+    {t:"Wi-Fi channel badlein", b:"Mohallay ke tamam routers aksar ek hi channel par hotay hain, jis se bheer ho jati hai. Router ki settings mein ja kar 2.4GHz ka channel <b>1, 6 ya 11</b> mein se koi ek rakh kar azmayein, jo sab se tez chale wohi rehne dein. Router settings kholne ke liye browser mein aksar <b>192.168.1.1</b> likha jata hai, username password router ke sticker par hota hai."},
+    {t:"DNS badal kar dekhein", b:"Kabhi kabhi internet tez hota hai lekin websites dair se khulti hain — ye DNS ka masla hai. Phone mein <b>Settings &gt; Network &amp; internet &gt; Private DNS</b> khol kar <b>dns.google</b> ya <b>one.one.one.one</b> likh dein. Is se websites ke naam jaldi hal hotay hain aur browsing tez mehsoos hoti hai. Farq na pare to wapas Automatic kar dein."},
+    {t:"Background downloads check karein", b:"Ghar mein koi bara download, game update ya cloud backup chal raha ho to sab ka internet slow ho jata hai. Phone aur laptop par check karein ke Play Store, Windows Update ya Google Photos ka backup to nahi chal raha. Aise kaam raat ko ya us waqt rakhein jab internet kam istemaal hota ho."},
+    {t:"Phone ki taraf se bhi safai karein", b:"Phone mein bohat si apps background mein data istemaal karti rehti hain. <b>Settings &gt; Data usage</b> mein dekh kar ghair zaroori apps ka background data band kar dein. Browser ka cache saaf karne aur phone restart karne se bhi browsing behtar ho jati hai. Agar sirf ek hi phone slow hai aur baqi theek hain to masla usi phone mein hai, router mein nahi."}
+  ],
+  warning:"Router ki settings mein sirf wohi cheez badlein jo samajh aaye. Ghalat setting se internet band ho sakta hai. Kuch bhi badalne se pehle purani setting ka screenshot le lein taake wapas laana asaan ho. Reset button dabane se tamam settings khatam ho jati hain.",
+  still:[
+    "Agar speed har waqt package se bohat kam hai to company ki helpline par call karke line check karwayein, kabhi kabhi masla bahar ki taar ya port ka hota hai.",
+    "Baray ghar mein ek router kafi nahi hota — Wi-Fi extender ya mesh system lagane se door walay kamron mein bhi signal theek ho jata hai.",
+    "Purana router (5 saal se zyada) naye package ki poori speed de hi nahi sakta, company se naya router mangna behtar hal hai."
+  ]
+},
+{
+  id:"battery-jaldi-khatam", cat:"apps", mins:8, level:"Asaan", date:"2026-11-24", popular:true,
+  title:"Phone Ki Battery Jaldi Khatam Hoti Hai? Ye Settings Kaam Karein Gi",
+  excerpt:"Subah full charge, dopahar tak khatam? Screen, background apps aur location settings battery kha rahi hoti hain. Ye tabdeelian battery ko wazeh tor par barhayein gi.",
+  tags:"battery jaldi khatam battery saver screen brightness background apps",
+  intro:"Battery ka jaldi khatam hona aaj kal har phone user ki shikayat hai, lekin is ki bari wajah aksar battery kharab hona nahi, balkay settings hoti hain. Screen sab se zyada battery leti hai, us ke baad woh apps jo background mein jaagti rehti hain, aur phir location aur kamzor signal. Is guide mein woh settings di gayi hain jo roz ke istemaal mein takleef diye baghair battery barhati hain. Har setting ke baad ek din istemaal karke farq dekhein. Agar phone do saal se zyada purana hai aur tamam settings ke bawajood battery aadha din bhi nahi nikalti, to aakhir mein battery badalwane ka mashwara bhi diya gaya hai.",
+  steps:[
+    {t:"Dekhein battery kahan ja rahi hai", b:"<b>Settings &gt; Battery &gt; Battery usage</b> kholein. Yahan saaf nazar aayega kaun si app kitni battery le rahi hai. Agar koi aisi app oopar hai jo aap istemaal hi nahi karte, to wohi mujrim hai — use update karein, us ka background istemaal band karein ya uninstall kar dein. Bina ye dekhe andaza lagana waqt zaya karna hai."},
+    {t:"Screen ki settings theek karein", b:"Auto-brightness on rakhein aur brightness zaroorat se zyada na rakhein. <b>Settings &gt; Display</b> mein screen timeout 30 second ya 1 minute kar dein, taake phone bekaar jalta na rahe. Agar phone mein dark mode aur AMOLED screen hai to dark mode on karne se bhi battery bachti hai. 120Hz refresh rate walay phone mein 60Hz karne se bhi wazeh farq parta hai."},
+    {t:"Background apps mehdood karein", b:"<b>Settings &gt; Apps</b> mein ja kar ghair zaroori apps ki <b>Battery</b> setting ko <b>\"Restricted\"</b> kar dein. Khaas tor par shopping, khabron aur safai wali apps background mein jaagti rehti hain. WhatsApp jaisi zaroori apps ko restricted na karein, warna messages late aayein ge. Ye tawazun hi asal hunar hai."},
+    {t:"Location aur Bluetooth band rakhein", b:"Location (GPS) har waqt on rehne se battery tez khatam hoti hai. Use sirf tab on karein jab maps ya ride chahiye ho. <b>Settings &gt; Location &gt; App permissions</b> mein ja kar har app ko <b>\"Only while in use\"</b> par kar dein. Bluetooth aur hotspot bhi istemaal ke baad band karna aadat bana lein."},
+    {t:"Battery Saver ka sahi istemaal karein", b:"<b>Settings &gt; Battery &gt; Battery Saver</b> ko 20 ya 30 feesad par khud on honay par laga dein. Ye background kaam rok kar battery ko aakhri waqt tak khenchta hai. Safar ya lambi duty walay din subah se hi Battery Saver on kar lena aqalmandi hai, phone ki raftaar mein halka sa farq aayega lekin battery dugni dair chalegi."},
+    {t:"Kamzor signal mein aeroplane mode azmayein", b:"Jahan signal kamzor ho, phone signal dhoondne mein bohat battery khata hai. Aisi jagah par agar call ki zaroorat nahi to aeroplane mode on karke sirf Wi-Fi chala lein. Raat ko sotay waqt bhi aeroplane mode ya Do Not Disturb lagane se subah tak battery bohat kam girti hai."},
+    {t:"Charging ki achi aadatein apnayein", b:"Battery ko har dafa 0 tak khatam karke 100 tak charge karna us ki umar kam karta hai. 20 se 80 feesad ke darmiyan rakhna behtar hai. Raat bhar charge par lagaye rakhne se bhi waqt ke saath battery kamzor hoti hai — kuch phones mein <b>\"Optimized charging\"</b> ya <b>\"Protect battery\"</b> ka option hota hai, use on kar dein. Hamesha achi company ka charger istemaal karein."}
+  ],
+  warning:"Battery bachane wali \"cleaner\" aur \"booster\" apps khud background mein chal kar battery khaati hain aur ads dikhati hain. Inhein uninstall kar dein — Android ki apni settings hi kafi hain.",
+  still:[
+    "Phone do saal se purana hai aur battery phoolne ya achanak percentage girne ki alamat hai to battery badalwana hi hal hai, ye aam tor par sasta par jata hai.",
+    "Software update ke baad battery zyada gir rahi hai to do teen din intezaar karein, phone naye system ke saath adjust ho jata hai.",
+    "Factory reset se pehle backup lazmi lein, aur ye sirf tab karein jab koi app pehchan mein na aa rahi ho jo battery kha rahi hai."
+  ]
+},
+{
+  id:"deleted-photos-wapas-layen", cat:"android", mins:7, level:"Darmiyana", date:"2026-11-22", popular:false,
+  title:"Deleted Photos Wapas Kaise Layen? Android Ke Tamam Tareeqay",
+  excerpt:"Ghalti se photos delete ho gayin? Ghabrayein nahi — Gallery trash, Google Photos aur WhatsApp backup se aksar photos wapas mil jati hain. Waqt par ye steps karein.",
+  tags:"deleted photos wapas recover gallery trash google photos recycle bin",
+  intro:"Photos ghalti se delete ho jana bohat takleef deh hai, khaas tor par jab woh family ki ya kisi khaas mauqay ki hon. Achi baat ye hai ke aaj kal ke phones mein delete ki gayi photos foran hamesha ke liye khatam nahi hotin — woh pehle trash ya recycle bin mein jati hain jahan 30 din tak rehti hain. Is ke ilawa Google Photos ka backup aur WhatsApp ke folders bhi aksar wohi photos sambhalay hotay hain. Sab se zaroori baat waqt hai: jitni jaldi ye steps karein ge, utna hi zyada chance hai. Aur jab tak photos na mil jayein, phone mein nayi bari files download karne se parhez karein, kyunke nayi files purani delete shuda jagah par likhi ja sakti hain.",
+  steps:[
+    {t:"Gallery ka Trash / Recycle Bin check karein", b:"Gallery app kholein, menu (teen lines ya teen dots) mein <b>\"Trash\"</b> ya <b>\"Recycle Bin\"</b> par jayein. Delete ki gayi photos yahan 30 din tak rehti hain. Apni photo select karke <b>Restore</b> dabayein, woh wapas gallery mein aa jayegi. Samsung, Xiaomi, Oppo, Vivo — taqreeban tamam phones mein ye sahulat hai, sirf naam thora alag ho sakta hai."},
+    {t:"Google Photos ka Trash dekhein", b:"Agar Google Photos istemaal karte hain to app khol kar <b>Library &gt; Trash</b> mein jayein. Backup wali photos yahan 60 din tak rehti hain. Photo select karke <b>Restore</b> kar dein. Agar photo yahan nahi lekin backup on tha, to Google Photos ki website par computer se login karke bhi check kar lein, kabhi kabhi photo wahan nazar aa jati hai."},
+    {t:"Google Photos mein search karke dekhein", b:"Kabhi kabhi photo delete nahi hoti, sirf gallery mein nazar nahi aati. Google Photos mein oopar search mein jagah, shakhs ya cheez ka naam likh kar dhoondein, masalan \"beach\" ya kisi ka naam. <b>Archive</b> wala folder bhi check karein, ghalti se archive honay wali photos wahan chali jati hain."},
+    {t:"WhatsApp aur doosray folders check karein", b:"Agar photo WhatsApp par aayi thi to File Manager mein <b>Android &gt; media &gt; com.whatsapp &gt; WhatsApp &gt; Media</b> ke folders dekhein. Aksar photo gallery se delete ho jati hai lekin WhatsApp ke folder mein pari rehti hai. Isi tarah <b>DCIM</b> aur <b>Pictures</b> folders bhi khol kar dekhein, aur File Manager ki search mein photo ke naam ka hissa likh kar dhoondein."},
+    {t:"Memory card check karein", b:"Agar photos memory card par save hoti theen to card nikal kar computer mein laga kar dekhein. Computer par delete shuda files kabhi kabhi recycle bin ya card ke hidden folders mein mil jati hain. Card ko phone mein format bilkul na karein, warna recovery ka chance khatam ho jayega."},
+    {t:"Aindah ke liye backup on kar dein", b:"Photos mil jayein ya na milen, aaj hi <b>Google Photos &gt; Settings &gt; Backup</b> on kar dein aur Wi-Fi par backup honay dein. Is ke baad phone kho jaye ya kharab ho jaye, photos mehfooz rahein gi. Zaroori photos ko waqtan fawaqtan computer ya external drive mein bhi copy kar lena sab se mehfooz tareeqa hai."}
+  ],
+  warning:"Internet par milne wali \"photo recovery\" apps se hoshiyar rahein. In mein se aksar jhooti umeed de kar paisay mangti hain, ads dikhati hain ya phone mein kharab software dal deti hain. Agar photos trash aur backup mein nahi hain to aam user ke liye recovery taqreeban mumkin nahi rehti — kisi app ko paisay dene se pehle khoob soch lein.",
+  still:[
+    "Agar phone factory reset ho chuka hai aur backup bhi nahi tha to photos wapas lana aam tor par mumkin nahi hota.",
+    "Bohat zaroori photos hon to kisi mustanad data recovery service se mashwara kar sakte hain, lekin ye mehenga hota hai aur guarantee bhi nahi hoti.",
+    "WhatsApp chat backup restore karne se purani chats ke saath media bhi wapas aa sakta hai, lekin is se mojooda chats purani halat par chali jayein gi — ye step soch kar karein."
+  ]
+},
+{
+  id:"windows-11-screenshot", cat:"windows", mins:5, level:"Asaan", date:"2026-11-20", popular:false,
+  title:"Windows 11 Mein Screenshot Lene Ke 4 Tareeqay",
+  excerpt:"Poori screen, sirf ek window, ya screen ka chuna hua hissa — Windows 11 mein screenshot ke chaar asaan tareeqay, aur screenshot kahan save hota hai.",
+  tags:"screenshot windows 11 snipping tool print screen win shift s",
+  intro:"Screenshot lena roz ka kaam hai — koi error dikhana ho, payment ki raseed bhejni ho ya kisi setting ki tasveer kisi ko bhejni ho. Windows 11 mein is ke chaar tareeqay hain aur har ek ka apna faida hai. Sab se zyada kaam ka tareeqa woh hai jis mein screen ka sirf wohi hissa kata jata hai jo chahiye, taake zaati maloomat tasveer mein na aayein. Neeche chaaron tareeqay asaan alfaz mein diye gaye hain, saath ye bhi bataya gaya hai ke screenshot kahan save hota hai aur use foran WhatsApp ya email mein kaise lagaya jata hai. Ek dafa ye shortcut yaad ho jayein to screenshot lena do second ka kaam reh jata hai.",
+  steps:[
+    {t:"Win + Shift + S — sab se behtareen tareeqa", b:"Keyboard par <b>Windows + Shift + S</b> ek saath dabayein. Screen halki si dhundli ho jayegi aur oopar options aayein ge. Mouse se woh hissa select karein jis ka screenshot chahiye. Tasveer copy ho jayegi — ab WhatsApp, email ya Paint mein ja kar <b>Ctrl + V</b> dabate hi screenshot lag jayega. Ye tareeqa is liye behtareen hai ke sirf zaroori hissa jata hai, poori screen nahi."},
+    {t:"Snipping Tool se screenshot aur editing", b:"Start menu mein <b>\"Snipping Tool\"</b> search karke kholein aur <b>New</b> dabayein. Hissa select karne ke baad tasveer app mein khul jayegi jahan aap us par line laga sakte hain, koi hissa chhupa sakte hain aur phir <b>Save</b> karke file bana sakte hain. Agar screenshot mein koi number ya naam chhupana hai to ye tareeqa sab se mehfooz hai."},
+    {t:"Print Screen — poori screen copy karein", b:"Keyboard par <b>PrtSc</b> (Print Screen) ka button dabane se poori screen copy ho jati hai. Phir Paint ya kisi bhi jagah <b>Ctrl + V</b> se paste kar dein. Kuch laptops par ye button <b>Fn</b> ke saath dabana parta hai. Ye sab se purana aur tez tareeqa hai jab poori screen hi bhejni ho."},
+    {t:"Win + Print Screen — seedha file save karein", b:"<b>Windows + PrtSc</b> dabane se screen ek lamhay ke liye halki si kaali hogi aur screenshot seedha file ki surat mein save ho jayega. Ye files <b>Pictures &gt; Screenshots</b> folder mein milti hain. Jab kai screenshots ek ke baad ek lene hon to ye tareeqa sab se asaan hai, har dafa paste karne ki zaroorat nahi parti."},
+    {t:"Sirf ek window ka screenshot", b:"Jis window ka screenshot chahiye use select karke <b>Alt + PrtSc</b> dabayein. Sirf wohi window copy hogi, peeche ki screen nahi aayegi. Ye tareeqa tab kaam aata hai jab aap kisi ek app ki tasveer bhejna chahte hain aur baqi screen par zaati cheezein khuli hain."},
+    {t:"Screenshot bhejne se pehle check karein", b:"Screenshot bhejne se pehle ek nazar dekh lein ke us mein koi zaati maloomat — OTP, bank balance, password ya kisi ka number — to nazar nahi aa raha. Aisi cheez ho to Snipping Tool mein us hisay par kaali line laga dein ya sirf zaroori hissa kaat kar bhejein. Ye choti si ehtiyaat bohat si pareshani se bachati hai."}
+  ],
+  warning:null,
+  still:[
+    "Agar PrtSc button kaam nahi kar raha to laptop par Fn ke saath dabaa kar dekhein, kuch models mein ye lazmi hota hai.",
+    "Screenshot save nahi ho raha to Pictures folder mein jagah check karein, storage bhari honay par file nahi banti.",
+    "Game ke doran screenshot ke liye Win + G dabaa kar Game Bar kholein, wahan camera ka button screenshot le deta hai."
+  ]
+}
+,
+{
+  id:"iphone-storage-full", cat:"iphone", mins:8, level:"Asaan", date:"2026-11-18", popular:false,
+  title:"iPhone Ki Storage Full? System Data Aur Photos Ka Hal",
+  excerpt:"iPhone mein jagah khatam aur samajh nahi aa raha kahan gayi? iPhone Storage page, offload apps aur System Data ko samajh kar GBs space khali karein.",
+  tags:"iphone storage full system data icloud offload apps photos",
+  intro:"iPhone ki storage bhar jaye to camera photo lene se inkaar kar deta hai, apps update nahi hotin aur kabhi kabhi phone hang bhi honay lagta hai. iPhone mein memory card nahi lagta, is liye jagah ka hisaab rakhna aur bhi zaroori hai. Achi baat ye hai ke iOS khud batata hai ke jagah kahan gayi hai aur kya delete karna sab se zyada faida dega. Is guide mein pehle storage ka naqsha samjhaya gaya hai, phir woh tareeqay diye gaye hain jin se data khoye baghair jagah khali hoti hai — khaas tor par woh \"System Data\" jo aksar sab se zyada pareshan karta hai. Har step ke baad storage page dobara dekh kar farq note karein.",
+  steps:[
+    {t:"iPhone Storage page kholein", b:"<b>Settings &gt; General &gt; iPhone Storage</b> kholein. Oopar rangon wali patti batati hai ke Apps, Photos, iOS aur System Data kitni jagah le rahe hain. Neeche apps size ke hisab se lagi hoti hain. iOS khud kuch mashwaray bhi deta hai, masalan purani attachments ya bari videos delete karne ke — inhein pehle dekh lein, aksar yahin se kaam ho jata hai."},
+    {t:"Bari apps ko Offload karein", b:"Jo app zyada jagah le rahi hai lekin kabhi kabhar istemaal hoti hai, use khol kar <b>\"Offload App\"</b> dabayein. Is se app hat jayegi lekin us ka data aur documents mehfooz rahein ge. Jab dobara zaroorat ho, home screen par usi icon ko tap karne se app wapas aa jayegi aur sab kuch waisa hi milega. Games ke liye ye tareeqa khaas tor par kaam ka hai."},
+    {t:"Photos ko iCloud par optimize karein", b:"<b>Settings</b> mein apne naam par tap karke <b>iCloud &gt; Photos</b> kholein aur <b>\"Optimize iPhone Storage\"</b> on kar dein. Asal bari photos iCloud mein rahein gi aur phone mein halki copy rahegi, jis se kai GB jagah khali ho jati hai. Is ke liye iCloud mein jagah hona zaroori hai — muft 5 GB aksar kam par jata hai, to zaroorat paray to chota sa plan lena parta hai ya photos computer mein copy karni parti hain."},
+    {t:"Recently Deleted saaf karein", b:"Photos app mein <b>Albums &gt; Recently Deleted</b> kholein. Delete ki gayi photos yahan 30 din tak jagah gheray rehti hain. Agar yaqeen hai ke ye photos nahi chahiyein to <b>\"Delete All\"</b> karke foran jagah khali kar lein. Bohat se log photos delete karke samajhte hain jagah khali ho gayi, halanke woh yahin pari hoti hain."},
+    {t:"Messages ki bari attachments hatayein", b:"iPhone Storage page par <b>Messages</b> kholein, wahan bari videos aur photos ki list milti hai jo chats mein aayi theen. Jo zaroori nahi, delete kar dein. WhatsApp ke liye bhi yehi karein: WhatsApp mein <b>Settings &gt; Storage and data &gt; Manage storage</b> se bari videos saaf karein, iPhone par WhatsApp aksar sab se zyada jagah leta hai."},
+    {t:"System Data ko kam karein", b:"\"System Data\" mein cache, logs aur temporary files hoti hain. Ye khud bakhud kam zyada hoti rehti hai. Ise kam karne ka sab se asaan tareeqa phone restart karna hai. Safari ka cache <b>Settings &gt; Safari &gt; Clear History and Website Data</b> se saaf karein. Agar System Data 15 GB se zyada hai aur restart se bhi kam nahi hota to iOS update kar ke dekhein, update ke doran purani files saaf ho jati hain."},
+    {t:"Downloads aur offline content check karein", b:"Netflix, YouTube aur Spotify par download ki gayi videos aur ganay chup chaap GBs le lete hain. Har app ki downloads wali list khol kar purana content delete kar dein. Files app ke <b>Downloads</b> folder mein bhi purani PDFs aur files pari hoti hain, unhein bhi saaf kar dein."}
+  ],
+  warning:"Photos delete karne se pehle ye yaqeen kar lein ke woh iCloud ya computer par mehfooz hain. Recently Deleted se hamesha ke liye delete ki gayi photo wapas nahi aati. Aur \"Erase All Content and Settings\" storage saaf karne ka hal nahi hai jab tak mukammal backup na ho.",
+  still:[
+    "Agar storage khali honay ke bawajood camera ya apps jagah mangti hain to phone restart karein, kabhi kabhi hisaab refresh honay se masla hal ho jata hai.",
+    "iOS update ke liye jagah chahiye to computer se iTunes/Finder ke zariye update karne mein phone par kam jagah lagti hai.",
+    "64 GB wala iPhone hai to photos computer mein copy karna aur apps mehdood rakhna hi lamba hal hai."
+  ]
+},
+{
+  id:"iphone-battery-health", cat:"iphone", mins:7, level:"Asaan", date:"2026-11-16", popular:false,
+  title:"iPhone Battery Jaldi Khatam Hoti Hai? Battery Health Check Karein",
+  excerpt:"iPhone ki battery aadha din bhi nahi nikalti? Battery Health percentage dekhein, optimized charging on karein aur woh settings badlein jo battery kha rahi hain.",
+  tags:"iphone battery health percentage jaldi khatam optimized charging",
+  intro:"iPhone ki battery waqt ke saath kamzor hoti hai, ye har lithium battery ki fitrat hai. Lekin kabhi kabhi battery theek hoti hai aur masla settings ya kisi app ka hota hai. iPhone mein Battery Health ka page saaf batata hai ke battery asal halat mein kitni reh gayi hai, is liye andazay ke bajaye pehle ye number dekhna chahiye. Is guide mein pehle Battery Health samjhaya gaya hai ke kaun sa percentage theek hai aur kab battery badalwana chahiye, phir woh settings di gayi hain jin se roz ki battery behtar hoti hai. Ye tamam steps iPhone ki apni settings mein hain, koi app download karne ki zaroorat nahi.",
+  steps:[
+    {t:"Battery Health percentage dekhein", b:"<b>Settings &gt; Battery &gt; Battery Health &amp; Charging</b> kholein. <b>Maximum Capacity</b> batati hai ke battery nayi halat ke muqablay mein kitni reh gayi hai. 90 feesad se oopar bilkul theek hai, 85 se 90 ke darmiyan aam hai, aur 80 feesad se neeche battery badalwane ka waqt aa gaya hota hai — Apple bhi 80 feesad ko hi had manta hai. Yahan ye bhi likha aata hai ke battery service ki zaroorat hai ya nahi."},
+    {t:"Dekhein battery kaun si app kha rahi hai", b:"<b>Settings &gt; Battery</b> mein neeche apps ki list hai ke pichlay 24 ghanton mein kis ne kitni battery li. Agar koi app background mein zyada battery le rahi hai aur aap use istemaal bhi nahi karte, to use update karein ya delete kar dein. Facebook aur Instagram jaisi apps aksar oopar hoti hain."},
+    {t:"Optimized Battery Charging on karein", b:"<b>Battery Health &amp; Charging</b> wale page par <b>\"Optimized Battery Charging\"</b> on kar dein. Ye raat bhar charging mein battery ko 80 feesad par rok kar subah uthne se pehle poora karta hai, jis se battery ki umar barhti hai. Naye iPhones mein <b>80% Limit</b> ka option bhi hota hai — agar roz ka istemaal halka hai to ye limit battery ko saalon theek rakhti hai."},
+    {t:"Background App Refresh band karein", b:"<b>Settings &gt; General &gt; Background App Refresh</b> mein ja kar ghair zaroori apps band kar dein, ya poori setting ko <b>Wi-Fi</b> par kar dein. Is se apps peeche chup chaap battery nahi khayein gi. WhatsApp jaisi zaroori apps ko on rehne dein taake messages waqt par aayein."},
+    {t:"Location Services mehdood karein", b:"<b>Settings &gt; Privacy &amp; Security &gt; Location Services</b> mein har app ko <b>\"While Using the App\"</b> par kar dein. Jo apps har waqt location mangti hain, woh battery ki bari dushman hain. Neeche <b>System Services</b> mein bhi ghair zaroori cheezein, masalan location-based ads, band kar dein."},
+    {t:"Screen aur Always-On settings theek karein", b:"Auto-brightness on rakhein aur Dark Mode istemaal karein, khaas tor par OLED screen walay iPhones par is se battery bachti hai. Agar iPhone mein Always-On Display hai aur battery jaldi khatam hoti hai to <b>Settings &gt; Display &amp; Brightness</b> mein use band karke farq dekhein. Screen hi battery ki sab se bari kharch hai."},
+    {t:"Low Power Mode ka sahi istemaal karein", b:"Jis din battery lambi chalani ho, subah se <b>Low Power Mode</b> on kar lein — Control Centre mein battery wala button laga lein taake ek tap se on ho jaye. Ye background kaam aur animations kam karke battery ko wazeh tor par barha deta hai. Rozana har waqt on rakhna zaroori nahi, lekin safar walay din ye bohat kaam aata hai."}
+  ],
+  warning:"Sasti duplicate cable aur adapter iPhone ki battery ko waqt se pehle kharab kar dete hain. Hamesha Apple ka asal ya MFi certified charger istemaal karein. Battery badalwani ho to kisi mustanad jagah se badalwayein, ghair asal battery par iPhone warning bhi deta hai aur sehat bhi nazar nahi aati.",
+  still:[
+    "Battery Health 80 feesad se neeche hai to settings se farq mehdood hoga — battery badalwana hi asal hal hai aur phone naya jaisa ho jata hai.",
+    "iOS update ke baad do teen din battery zyada gir sakti hai, phone background mein apna kaam mukammal karta hai, phir theek ho jati hai.",
+    "Phone garam ho kar band ho jata hai ya battery phool gayi hai to istemaal band karke foran service centre jayein."
+  ]
+}
+];
+
+/* ================= Policy pages ================= */
+var PAGES = {
+  about: { title:"About Us — TechFixDaily Ke Baare Mein", desc:"TechFixDaily Pakistan ke aam users ke liye Roman Urdu mein tech masail ke asaan hal faraham karta hai.",
+    body:'<p><b>TechFixDaily</b> ek tech help website hai jahan roz ke tech masail ke asaan, step-by-step hal Roman Urdu mein diye jate hain. Hamara maqsad simple hai: jab aap ka phone storage full kar de, battery jaldi khatam honay lage, Wi-Fi password bhool jaye ya laptop slow ho jaye, to aap ko mushkil English articles mein ulajhne ke bajaye apni zuban mein saaf aur mehfooz hal mil jaye.</p>'
+    +'<h2>Hum kya karte hain</h2><p>Hum Android, iPhone, Windows laptop, Wi-Fi/Internet, WhatsApp aur aam apps ke masail par original guides likhte hain. Har guide mein masla samjhaya jata hai, phir numbered steps diye jate hain, aur jahan data delete honay ka khatra ho wahan wazeh warning bhi hoti hai. Tamam guides aam user ko samne rakh kar likhi jati hain — koi mushkil technical zuban nahi, sirf wohi alfaz jo phone ki settings mein nazar aate hain.</p>'
+    +'<h2>Hamara usool</h2><ul><li>Har guide original likhi jati hai, kahin se copy nahi ki jati.</li><li>Pehle woh hal diye jate hain jo bilkul safe hon, khatarnak steps par warning lazmi hoti hai.</li><li>Koi jhooti umeed nahi — jo masla ghar par hal nahi ho sakta, wahan saaf likha hota hai ke service centre jayein.</li></ul>'
+    +'<h2>Website ke baare mein</h2><p>TechFixDaily ko <b>Hassan</b> chalata hai. Ye website Pakistan ke aam mobile aur laptop users ke liye banayi gayi hai, taake roz ke tech masail ka hal apni zuban, Roman Urdu, mein asaani se mil sake. Website ke kharchay advertisements se poore hote hain, jin ki tafseel <a href="#/page/privacy" style="color:var(--teal-ink);font-weight:800">Privacy Policy</a> mein di gayi hai.</p>'
+    +'<h2>Rabta</h2><p>Koi sawal, mashwara ya kisi guide mein ghalti nazar aaye to <a href="#/page/contact" style="color:var(--teal-ink);font-weight:800">Contact page</a> se hum se rabta karein. Aap ki raye se hi TechFixDaily behtar banta hai.</p>' },
+  contact: { title:"Contact — Hum Se Rabta Karein", desc:"TechFixDaily se rabta karein — sawal, mashwara ya guide ki darkhwast ke liye email karein.",
+    body:'<p>Aap ka koi sawal hai, kisi guide mein masla aa raha hai, ya aap chahte hain ke hum kisi khaas tech maslay par guide likhein? Hum se email par rabta karein, hum jald az jald jawab dene ki koshish karte hain.</p>'
+    +'<h2>Website Owner</h2><p><b>Hassan</b> — TechFixDaily</p>'
+    +'<h2>Email</h2><p><b><a href="mailto:hassanmirxa41@gmail.com" style="color:var(--teal-ink)">hassanmirxa41@gmail.com</a></b></p>'
+    +'<h2>Email bhejte waqt ye likhein</h2><ul><li>Apne phone ya laptop ka model (masalan Samsung A15, iPhone 12, HP laptop)</li><li>Masla kab se hai aur screen par kya message aata hai</li><li>Aap ne ab tak kya kya azma liya hai</li></ul>'
+    +'<p>Ye tafseel honay se hum aap ko sahi aur jaldi jawab de sakte hain. Note karein ke hum phone repair ki service nahi dete, sirf maloomat aur rehnumai faraham karte hain.</p>'
+    +'<h2>Karobari rabta</h2><p>Advertising ya partnership ke liye bhi upar diye gaye email par rabta karein, subject mein "Business" likh dein.</p>' },
+  privacy: { title:"Privacy Policy", desc:"TechFixDaily ki privacy policy — hum kaun si maloomat lete hain, cookies aur Adsterra ads ke baare mein tafseel.",
+    body:'<p class="updated">Aakhri update: 14 December 2026</p>'
+    +'<p>TechFixDaily par aap ki privacy hamare liye ahem hai. Is policy mein bataya gaya hai ke hum kaun si maloomat jama karte hain, kyun karte hain, aur aap ke paas kya ikhtiyar hain.</p>'
+    +'<h2>Hum kaun si maloomat lete hain</h2><p>TechFixDaily istemaal karne ke liye account banana zaroori nahi. Hum aap ka naam, phone number ya koi zaati maloomat nahi mangte. Agar aap hum se email par rabta karte hain to sirf wohi maloomat hamare paas aati hai jo aap khud bhejte hain, aur woh sirf aap ke sawal ka jawab dene ke liye istemaal hoti hai.</p>'
+    +'<h2>Cookies aur advertising (Adsterra)</h2><p>Ye website apne kharchay chalane ke liye <b>Adsterra</b> ke zariye advertisements dikhati hai. Adsterra aur us ke advertising partners cookies aur isi tarah ki technologies istemaal kar sakte hain taake aap ko aap ki dilchaspi ke mutabiq ads dikhaye ja sakein aur ads ki performance naapi ja sake. In cookies mein aap ke browser ki aam maloomat hoti hai, masalan device ki qisam, browser aur IP address ki bunyaad par takhmini location. Hum aap ki zaati maloomat kisi ko farokht nahi karte.</p>'
+    +'<p>Aap apne browser ki settings se cookies band ya delete kar sakte hain. Cookies band karne se website phir bhi chalegi, lekin ads aap ki dilchaspi ke mutabiq nahi rahein ge.</p>'
+    +'<h2>Favorites ki maloomat</h2><p>Jo guides aap heart icon se favorite karte hain, woh sirf aap ke apne browser mein save hoti hain. Ye maloomat hamare paas nahi aati aur browser ka data saaf karne se khatam ho jati hai.</p>'
+    +'<h2>Third-party services</h2><p>Ads ke ilawa ye website fonts jaisi aam web services istemaal kar sakti hai. Adsterra aur us ke partners apni privacy policies ke mutabiq cookies istemaal karte hain; un ki policies un ki apni websites par parhi ja sakti hain. Agar aap personalized ads nahi chahte to browser settings se third-party cookies band kar dein ya browser ka private/incognito mode istemaal karein.</p>'
+    +'<h2>Aap ke ikhtiyar</h2><p>Aap kisi bhi waqt apne browser se cookies aur saved favorites delete kar sakte hain. Agar aap ne email par rabta kiya tha aur chahte hain ke woh email delete kar di jaye, to usi email se humein likh dein, hum woh correspondence delete kar dein ge.</p>'
+    +'<h2>Bachon ki privacy</h2><p>Ye website aam users ke liye hai aur jaan boojh kar 13 saal se kam umar bachon ki maloomat jama nahi karti.</p>'
+    +'<h2>Policy mein tabdeeli</h2><p>Hum waqtan fawaqtan is policy ko update kar sakte hain. Tabdeeli honay par is page par nayi tareekh likh di jayegi.</p>'
+    +'<h2>Rabta</h2><p>Privacy ke baare mein koi sawal ho to <a href="mailto:hassanmirxa41@gmail.com" style="color:var(--teal-ink);font-weight:800">hassanmirxa41@gmail.com</a> par email karein.</p>' },
+  terms: { title:"Terms of Use — Istemaal Ki Sharait", desc:"TechFixDaily istemaal karne ki sharait aur usool.",
+    body:'<p class="updated">Aakhri update: 14 December 2026</p>'
+    +'<p>TechFixDaily istemaal karke aap in sharait se ittefaq karte hain. Agar aap in se mutafiq nahi to barah-e-karam website istemaal na karein.</p>'
+    +'<h2>Maloomat ka maqsad</h2><p>Is website par di gayi guides sirf aam maloomat aur rehnumai ke liye hain. Hum koshish karte hain ke har guide durust aur mehfooz ho, lekin har phone aur laptop ka model mukhtalif hota hai, is liye kisi step par amal karne se pehle apni samajh se jaiza lein. Khaas tor par woh steps jin mein data delete honay ki warning di gayi hai, un par amal se pehle backup lazmi lein.</p>'
+    +'<h2>Zimmedari</h2><p>Kisi guide par amal karne se honay walay kisi nuqsan — data delete honay, device kharab honay ya kisi aur qisam ke nuqsan — ki zimmedari TechFixDaily par nahi hogi. Agar aap ko kisi step par shak ho to woh step na karein aur kisi mustanad technician se mashwara karein.</p>'
+    +'<h2>Content ka istemaal</h2><p>TechFixDaily ka tamam content — guides, text aur design — hamari malkiat hai. Aap guides ko zaati istemaal ke liye parh aur share kar sakte hain, lekin baghair ijazat poora content copy karke apni website ya channel par lagana mana hai.</p>'
+    +'<h2>Advertisements</h2><p>Website par nazar aane walay ads teesri party (Adsterra) ke zariye aate hain. Kisi ad par click karke khareedi gayi cheez ya service ki zimmedari mutaliqa company ki hai, TechFixDaily ki nahi.</p>'
+    +'<h2>Tabdeeli</h2><p>Hum in sharait ko kisi bhi waqt update kar sakte hain. Nayi sharait is page par shaya hotay hi laagu ho jayein gi.</p>'
+    +'<h2>Rabta</h2><p>In sharait ke baare mein sawal ho to <a href="mailto:hassanmirxa41@gmail.com" style="color:var(--teal-ink);font-weight:800">hassanmirxa41@gmail.com</a> par email karein.</p>' },
+  disclaimer: { title:"Disclaimer", desc:"TechFixDaily ka disclaimer — guides par amal karne se pehle ye parh lein.",
+    body:'<p class="updated">Aakhri update: 14 December 2026</p>'
+    +'<p>TechFixDaily par mojood tamam maloomat naik niyyati aur aam rehnumai ke liye shaya ki jati hain. Hum har guide ko durust aur taaza rakhne ki poori koshish karte hain, lekin technology roz badalti hai — kisi phone update ke baad settings ki jagah ya naam badal sakta hai. Is liye hum is baat ki zamanat nahi dete ke har guide har device par bilkul waisi hi kaam karegi.</p>'
+    +'<h2>Apni zimmedari par amal karein</h2><p>Kisi bhi guide ke steps par amal aap apni zimmedari par karte hain. Data delete honay, settings bigarne ya device ko nuqsan pohnchne ki surat mein TechFixDaily zimmedar nahi hoga. Jin steps mein warning di gayi hai, unhein khaas tawajjo se parhein aur pehle backup lein.</p>'
+    +'<h2>Professional mashwara nahi</h2><p>Ye website kisi mustanad technician ya service centre ka mutabadil nahi hai. Agar masla hardware ka hai — tooti screen, phooli battery, paani girna — to khud kholne ki koshish na karein, mustanad service centre jayein.</p>'
+    +'<h2>Bahari links aur ads</h2><p>Website par mojood ads aur bahari links teesri party ki websites par le jate hain jin par hamara ikhtiyar nahi. Un websites ke content aur policies ki zimmedari unhi ki hai.</p>' },
+  dmca: { title:"DMCA Policy", desc:"TechFixDaily ki DMCA policy — copyright ki shikayat kaise darj karein.",
+    body:'<p class="updated">Aakhri update: 14 December 2026</p>'
+    +'<p>TechFixDaily doosron ke copyright ka ehtram karta hai aur apne users se bhi yehi tawaqqu rakhta hai. Hamari tamam guides original likhi jati hain. Agar aap ko lagta hai ke is website par mojood koi content aap ke copyright ki khilaf warzi karta hai, to barah-e-karam humein email par ittila dein.</p>'
+    +'<h2>Shikayat mein ye maloomat dein</h2><ul><li>Aap ka naam aur rabta email</li><li>Us asal kaam ki tafseel jis ka copyright aap ke paas hai</li><li>Hamari website par us page ka link jahan mutanaza content hai</li><li>Ye bayan ke aap naik niyyati se samajhte hain ke ye istemaal copyright malik ki ijazat ke baghair hai</li><li>Ye bayan ke di gayi maloomat durust hain aur aap copyright malik hain ya us ke numainda hain</li></ul>'
+    +'<h2>Rabta</h2><p>DMCA shikayat is email par bhejein: <b><a href="mailto:hassanmirxa41@gmail.com" style="color:var(--teal-ink)">hassanmirxa41@gmail.com</a></b> — subject mein "DMCA" likh dein. Durust shikayat milne par hum mutanaza content ka jaiza le kar munasib karwai karein ge, jis mein content hatana bhi shamil ho sakta hai. Agar aap ko lagta hai ke aap ka content ghalti se hataya gaya hai to usi email par apni wazahat bhejein, hum dobara jaiza lein ge.</p>' }
+};
+
+/* ================= App logic ================= */
+var view = document.getElementById("view");
+var ICON_CLOCK = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>';
+var ICON_HEART = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7.5-4.6-9.3-9A5.2 5.2 0 0 1 12 6.4a5.2 5.2 0 0 1 9.3 5.1c-1.8 4.4-9.3 9-9.3 9z"/></svg>';
+var ICON_WARN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5 2.8 20h18.4L12 3.5z"/><path d="M12 10v4.4"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/></svg>';
+var ICON_SEARCH = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>';
+var ICON_ARROW = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13.5 6l6 6-6 6"/></svg>';
+
+function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function guideById(id){ for(var i=0;i<GUIDES.length;i++){ if(GUIDES[i].id===id) return GUIDES[i]; } return null; }
+function fmtDate(iso){
+  var m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  var p=iso.split("-"); return parseInt(p[2],10)+" "+m[parseInt(p[1],10)-1]+" "+p[0];
+}
+
+/* ---- Favorites (browser mein save) ---- */
+var FAV_KEY = "techfixdaily-favorites";
+var favorites = [];
+try { favorites = JSON.parse(window.localStorage.getItem(FAV_KEY) || "[]"); if(!Array.isArray(favorites)) favorites=[]; }
+catch(e){ favorites = []; }
+function isFav(id){ return favorites.indexOf(id) !== -1; }
+function saveFavs(){
+  try { window.localStorage.setItem(FAV_KEY, JSON.stringify(favorites)); } catch(e){}
+  updateFavBadge();
+}
+function toggleFav(id){
+  var i = favorites.indexOf(id);
+  if(i === -1) favorites.push(id); else favorites.splice(i,1);
+  saveFavs();
+  var btns = document.querySelectorAll('[data-fav="'+id+'"]');
+  for(var j=0;j<btns.length;j++){
+    btns[j].classList.toggle("on", isFav(id));
+    btns[j].setAttribute("aria-pressed", isFav(id) ? "true" : "false");
+    var lbl = btns[j].querySelector(".fav-label");
+    if(lbl) lbl.textContent = isFav(id) ? "Favorite mein save hai" : "Favorite karein";
+  }
+  if(location.hash === "#/favorites") render();
+}
+function updateFavBadge(){
+  var b = document.getElementById("favBadge");
+  if(!b) return;
+  b.hidden = favorites.length === 0;
+  b.textContent = favorites.length;
+}
+document.addEventListener("click", function(ev){
+  var btn = ev.target.closest ? ev.target.closest("[data-fav]") : null;
+  if(btn){ ev.preventDefault(); toggleFav(btn.getAttribute("data-fav")); }
+});
+
+/* ---- Ad slots (Adsterra placeholders) ---- */
+function adTop(){
+  return '<!-- ADSTERRA: Home top Banner 728x90 (mobile 320x50) ka code is slot mein paste karein -->'
+    + '<div class="ad-slot ad-top" role="complementary" aria-label="Advertisement">'
+    + '<span class="ad-label">Advertisement</span>'
+    + '<span class="ad-name">Adsterra Ad Space</span>'
+    + '<span class="ad-size mono"><span class="sz-desktop">Banner 728 × 90</span><span class="sz-mobile">Banner 320 × 50</span></span>'
+    + '</div>';
+}
+function adNative(){
+  return '<!-- ADSTERRA: Guide ke darmiyan Native Banner ka code is slot mein paste karein -->'
+    + '<div class="ad-slot ad-native" role="complementary" aria-label="Advertisement">'
+    + '<span class="ad-label">Advertisement</span>'
+    + '<span class="ad-name">Adsterra Ad Space</span>'
+    + '<span class="ad-size mono">Native Banner</span>'
+    + '</div>';
+}
+function adBox(where){
+  return '<!-- ADSTERRA: ' + where + ' Banner 300x250 ka code is slot mein paste karein -->'
+    + '<div class="ad-slot ad-box" role="complementary" aria-label="Advertisement">'
+    + '<span class="ad-label">Advertisement</span>'
+    + '<span class="ad-name">Adsterra Ad Space</span>'
+    + '<span class="ad-size mono">Banner 300 × 250</span>'
+    + '</div>';
+}
+
+/* ---- Cards ---- */
+function metaChips(g, showPop){
+  var lvlClass = g.level === "Asaan" ? "level-easy" : "level-mid";
+  return '<div class="g-meta">'
+    + '<span class="chip">' + ICON_CLOCK + g.mins + ' minute</span>'
+    + '<span class="chip ' + lvlClass + '">' + g.level + '</span>'
+    + (showPop && g.popular ? '<span class="chip pop">Popular</span>' : '')
+    + '</div>';
+}
+function guideCard(g){
+  var c = catById(g.cat);
+  return '<article class="g-card">'
+    + '<a class="g-link" href="#/guide/' + g.id + '" aria-label="' + esc(g.title) + '"></a>'
+    + '<div class="g-top"><span class="g-ic" style="background:' + c.tint + ';color:' + c.ink + '">' + c.icon + '</span>'
+    + '<span class="g-cat">' + c.name + '</span>'
+    + '<button type="button" class="fav-btn' + (isFav(g.id) ? ' on' : '') + '" data-fav="' + g.id + '" aria-pressed="' + isFav(g.id) + '" aria-label="Favorite karein: ' + esc(g.title) + '">' + ICON_HEART + '</button></div>'
+    + '<h3>' + esc(g.title) + '</h3>'
+    + '<p>' + esc(g.excerpt) + '</p>'
+    + metaChips(g, true)
+    + '</article>';
+}
+function catCard(c){
+  var n = GUIDES.filter(function(g){ return g.cat === c.id; }).length;
+  return '<a class="cat-card" href="#/category/' + c.id + '">'
+    + '<span class="cat-ic" style="background:' + c.tint + ';color:' + c.ink + '">' + c.icon + '</span>'
+    + '<h3>' + c.name + '</h3><p>' + c.desc + '</p>'
+    + '<div class="cat-count">' + n + ' guides →</div></a>';
+}
+function secHead(title, linkHref, linkText){
+  return '<div class="sec-head"><h2>' + title + '</h2><span class="rule"></span>'
+    + (linkHref ? '<a href="' + linkHref + '">' + linkText + '</a>' : '') + '</div>';
+}
+function setMeta(title, desc){
+  document.title = title;
+  function setTag(sel, val){
+    var el = document.querySelector(sel);
+    if(el && val) el.setAttribute("content", val);
+  }
+  setTag('meta[name="description"]', desc);
+  setTag('meta[property="og:title"]', title);
+  setTag('meta[property="og:description"]', desc);
+  setTag('meta[name="twitter:title"]', title);
+  setTag('meta[name="twitter:description"]', desc);
+}
+
+/* ---- Views ---- */
+function viewHome(){
+  setMeta("TechFixDaily — Roz Ke Tech Masail, Asaan Hal",
+    "TechFixDaily par Android, iPhone, Windows laptop, Wi-Fi aur WhatsApp ke aam masail ke asaan step-by-step hal Roman Urdu mein.");
+  var dayIndex = Math.floor(Date.now() / 86400000) % GUIDES.length;
+  var today = GUIDES[dayIndex];
+  var tc = catById(today.cat);
+  var popular = GUIDES.filter(function(g){ return g.popular; }).slice(0,6);
+  var latest = GUIDES.slice().sort(function(a,b){ return b.date < a.date ? -1 : 1; }).slice(0,6);
+
+  var html = '<section class="hero">'
+    + '<h1>Roz ke tech masail, <span class="hl">asaan hal.</span></h1>'
+    + '<p>Phone storage full, battery jaldi khatam, Wi-Fi password bhool gaye ya laptop slow hai? Har maslay ka step-by-step hal Roman Urdu mein — bina mushkil English ke.</p>'
+    + '<form class="search-box" id="heroSearch" role="search">'
+    + '<label class="search-field">' + ICON_SEARCH
+    + '<input type="search" id="heroSearchInput" placeholder="Masla likhein… masalan: storage full" aria-label="Guides search karein" autocomplete="off" /></label>'
+    + '<button class="search-go" type="submit">Search</button></form>'
+    + '<div class="hero-tags">'
+    + '<a href="#/search?q=storage">Storage full</a><a href="#/search?q=battery">Battery</a>'
+    + '<a href="#/search?q=wifi">Wi-Fi password</a><a href="#/search?q=whatsapp">WhatsApp</a>'
+    + '<a href="#/search?q=laptop">Laptop slow</a></div>'
+    + '</section>';
+
+  html += adTop();
+
+  html += secHead("Aaj Ka Fix", null, null);
+  html += '<section class="today">'
+    + '<div class="today-art"><span class="big-ic" aria-hidden="true">' + tc.icon.replace('stroke-width="1.9"','stroke-width="1.1"') + '</span>'
+    + '<span class="badge-today">★ Aaj Ka Fix · ' + tc.name + '</span></div>'
+    + '<div class="today-body"><h3>' + esc(today.title) + '</h3><p>' + esc(today.excerpt) + '</p>'
+    + metaChips(today, false)
+    + '<a class="today-cta" href="#/guide/' + today.id + '">Hal parhein ' + ICON_ARROW + '</a>'
+    + '</div></section>';
+
+  html += secHead("Categories", "#/categories", "Sab dekhein →");
+  html += '<div class="cat-grid">' + CATEGORIES.map(catCard).join("") + '</div>';
+
+  html += secHead("Popular Fixes", null, null);
+  html += '<p class="sec-sub">Woh guides jo sab se zyada parhi jati hain.</p>';
+  html += '<div class="guide-grid cols-3">' + popular.map(guideCard).join("") + '</div>';
+
+  html += adNative();
+
+  html += secHead("Latest Guides", null, null);
+  html += '<p class="sec-sub">Haal hi mein shaya honay wali nayi guides.</p>';
+  html += '<div class="guide-grid cols-3">' + latest.map(guideCard).join("") + '</div>';
+
+  html += adBox("Home bottom / sidebar");
+  return html;
+}
+
+function viewCategories(){
+  setMeta("Categories — TechFixDaily", "Android, iPhone, Windows laptop, Wi-Fi, WhatsApp aur Apps ki guides categories mein dekhein.");
+  return '<h1 class="page-title">Categories</h1>'
+    + '<p class="page-sub">Apne device ya maslay ki category chunein, tamam guides wahan mil jayein gi.</p>'
+    + '<div style="height:18px"></div>'
+    + '<div class="cat-grid">' + CATEGORIES.map(catCard).join("") + '</div>'
+    + adBox("Categories bottom / sidebar");
+}
+
+function viewCategory(id){
+  var c = catById(id);
+  var list = GUIDES.filter(function(g){ return g.cat === id; });
+  setMeta(c.name + " Guides — TechFixDaily", c.desc + " — TechFixDaily par Roman Urdu mein step-by-step guides.");
+  var html = '<nav class="crumb" aria-label="Breadcrumb"><a href="#/">Home</a> <span>›</span> <a href="#/categories">Categories</a> <span>›</span> <span>' + c.name + '</span></nav>'
+    + '<h1 class="page-title">' + c.name + ' Guides</h1>'
+    + '<p class="page-sub">' + c.desc + '. Kul ' + list.length + ' guides.</p>'
+    + '<div style="height:18px"></div>'
+    + '<div class="guide-grid">' + list.map(guideCard).join("") + '</div>'
+    + adBox("Category bottom / sidebar");
+  return html;
+}
+
+function viewGuide(id){
+  var g = guideById(id);
+  if(!g) return viewNotFound();
+  var c = catById(g.cat);
+  setMeta(g.title + " | TechFixDaily", g.excerpt);
+
+  var stepsHtml = "";
+  for(var i=0;i<g.steps.length;i++){
+    stepsHtml += '<li><h3>' + esc(g.steps[i].t) + '</h3><p>' + g.steps[i].b + '</p></li>';
+    if(i === 2) stepsHtml += '</ol>' + adNative() + '<ol class="steps" style="counter-reset:step 3">';
+  }
+
+  var related = GUIDES.filter(function(x){ return x.cat === g.cat && x.id !== g.id; });
+  if(related.length < 3){
+    GUIDES.forEach(function(x){
+      if(related.length < 3 && x.id !== g.id && related.indexOf(x) === -1 && x.popular) related.push(x);
+    });
+  }
+  related = related.slice(0,3);
+  var sidePopular = GUIDES.filter(function(x){ return x.popular && x.id !== g.id; }).slice(0,4);
+
+  var html = '<nav class="crumb" aria-label="Breadcrumb"><a href="#/">Home</a> <span>›</span> '
+    + '<a href="#/category/' + c.id + '">' + c.name + '</a> <span>›</span> <span>Guide</span></nav>'
+    + '<div class="guide-layout"><article class="guide">'
+    + '<h1>' + esc(g.title) + '</h1>'
+    + '<div class="guide-meta">'
+    + '<span class="chip">' + ICON_CLOCK + g.mins + ' minute mein hal</span>'
+    + '<span class="chip ' + (g.level === "Asaan" ? "level-easy" : "level-mid") + '">Mushkil: ' + g.level + '</span>'
+    + '<span class="chip">' + c.name + '</span>'
+    + '<span class="chip">' + fmtDate(g.date) + '</span>'
+    + '<button type="button" class="fav-wide' + (isFav(g.id) ? ' on' : '') + '" data-fav="' + g.id + '" aria-pressed="' + isFav(g.id) + '">'
+    + ICON_HEART + '<span class="fav-label">' + (isFav(g.id) ? "Favorite mein save hai" : "Favorite karein") + '</span></button>'
+    + '</div>'
+    + '<p class="lead">' + esc(g.excerpt) + '</p>'
+    + '<p>' + g.intro + '</p>'
+    + '<h2>Step by Step Hal</h2>'
+    + '<ol class="steps">' + stepsHtml + '</ol>';
+
+  if(g.warning){
+    html += '<div class="warn" role="note">' + ICON_WARN
+      + '<div><h3>Khayal rakhein</h3><p>' + g.warning + '</p></div></div>';
+  }
+
+  html += '<h2>Phir Bhi Theek Na Ho To</h2><div class="still"><ul>'
+    + g.still.map(function(s){ return '<li>' + s + '</li>'; }).join("")
+    + '</ul></div>'
+    + adBox("Guide end")
+    + '</article>'
+    + '<aside>'
+    + adBox("Sidebar")
+    + '<div class="side-box"><h3>Popular Fixes</h3>'
+    + sidePopular.map(function(x){
+        var xc = catById(x.cat);
+        return '<a class="side-link" href="#/guide/' + x.id + '">'
+          + '<span class="g-ic" style="background:' + xc.tint + ';color:' + xc.ink + '">' + xc.icon + '</span>'
+          + '<span>' + esc(x.title) + '<small>' + xc.name + ' · ' + x.mins + ' minute</small></span></a>';
+      }).join("")
+    + '</div></aside></div>';
+
+  html += secHead("Related Guides", "#/category/" + c.id, c.name + " ki tamam guides →");
+  html += '<div class="guide-grid cols-3">' + related.map(guideCard).join("") + '</div>';
+  return html;
+}
+
+function viewFavorites(){
+  setMeta("Meri Favorites — TechFixDaily", "Aap ki save ki gayi TechFixDaily guides.");
+  var list = favorites.map(guideById).filter(function(g){ return !!g; });
+  var html = '<h1 class="page-title">Meri Favorites</h1>'
+    + '<p class="page-sub">Jo guides aap ne heart icon se save ki hain, woh yahan milti hain — is browser mein mehfooz.</p>'
+    + '<div style="height:18px"></div>';
+  if(list.length === 0){
+    html += '<div class="empty">' + ICON_HEART
+      + '<h2>Abhi koi favorite nahi</h2>'
+      + '<p>Kisi bhi guide par heart icon dabayein, woh yahan save ho jayegi taake baad mein asaani se mil jaye.</p>'
+      + '<a class="btn-primary" href="#/">Guides dekhein</a></div>';
+  } else {
+    html += '<div class="guide-grid">' + list.map(guideCard).join("") + '</div>';
+  }
+  return html;
+}
+
+function searchGuides(q){
+  q = (q || "").trim().toLowerCase();
+  if(!q) return GUIDES.slice();
+  var words = q.split(/\s+/);
+  return GUIDES.filter(function(g){
+    var hay = (g.title + " " + g.excerpt + " " + g.tags + " " + catById(g.cat).name).toLowerCase();
+    return words.every(function(w){ return hay.indexOf(w) !== -1; });
+  });
+}
+function viewSearch(q){
+  setMeta("Search — TechFixDaily", "TechFixDaily ki tamam guides mein apna masla dhoondein.");
+  return '<h1 class="page-title">Guide Dhoondein</h1>'
+    + '<p class="page-sub">Apna masla likhein — masalan "storage", "battery", "wifi password" ya "whatsapp".</p>'
+    + '<label class="search-page-field">' + ICON_SEARCH
+    + '<input type="search" id="searchInput" placeholder="Masla likhein…" value="' + esc(q || "") + '" aria-label="Guides search karein" autocomplete="off" /></label>'
+    + '<div id="searchResults"></div>';
+}
+function renderSearchResults(q){
+  var box = document.getElementById("searchResults");
+  if(!box) return;
+  var list = searchGuides(q);
+  if(list.length === 0){
+    box.innerHTML = '<div style="height:18px"></div><div class="empty">' + ICON_SEARCH
+      + '<h2>Koi guide nahi mili</h2>'
+      + '<p>"' + esc(q) + '" ke liye koi guide nahi mili. Doosray alfaz azmayein, masalan sirf "battery" ya "storage" likhein.</p>'
+      + '<a class="btn-primary" href="#/categories">Categories dekhein</a></div>';
+    return;
+  }
+  box.innerHTML = '<p class="result-count">' + list.length + ' guide' + (list.length > 1 ? 's' : '') + ' mili' + (q ? ' — "' + esc(q) + '"' : '') + '</p>'
+    + '<div class="guide-grid">' + list.map(guideCard).join("") + '</div>';
+}
+
+function viewPage(id){
+  var p = PAGES[id];
+  if(!p) return viewNotFound();
+  setMeta(p.title + " | TechFixDaily", p.desc);
+  return '<nav class="crumb" aria-label="Breadcrumb"><a href="#/">Home</a> <span>›</span> <span>' + esc(p.title.split("—")[0].trim()) + '</span></nav>'
+    + '<article class="page-card"><h1>' + esc(p.title) + '</h1>' + p.body + '</article>'
+    + adBox("Page bottom / sidebar");
+}
+
+function viewMore(){
+  setMeta("More — TechFixDaily", "TechFixDaily ke tamam pages aur categories.");
+  function item(href, catId, title, sub){
+    var c = catById(catId);
+    return '<a class="menu-item" href="' + href + '">'
+      + '<span class="g-ic" style="background:' + c.tint + ';color:' + c.ink + '">' + c.icon + '</span>'
+      + '<span>' + title + '<small>' + sub + '</small></span>'
+      + '<span class="chev">' + ICON_ARROW + '</span></a>';
+  }
+  return '<h1 class="page-title">More</h1>'
+    + '<p class="page-sub">Categories, favorites aur website ke zaroori pages.</p>'
+    + '<div style="height:18px"></div><div class="menu-list">'
+    + item("#/categories","apps","Categories","Android, iPhone, Windows, Wi-Fi, WhatsApp")
+    + item("#/favorites","whatsapp","Meri Favorites","Save ki gayi guides")
+    + item("#/page/about","wifi","About Us","TechFixDaily ke baare mein")
+    + item("#/page/contact","android","Contact","Sawal ya mashwara bhejein")
+    + item("#/page/privacy","iphone","Privacy Policy","Cookies aur ads ki tafseel")
+    + item("#/page/terms","windows","Terms of Use","Istemaal ki sharait")
+    + item("#/page/disclaimer","apps","Disclaimer","Guides par amal se pehle parhein")
+    + item("#/page/dmca","wifi","DMCA","Copyright shikayat")
+    + '</div>'
+    + adBox("More bottom / sidebar");
+}
+
+function viewNotFound(){
+  setMeta("Page Nahi Mila — TechFixDaily", "Ye page mojood nahi hai.");
+  return '<div class="empty">' + ICON_SEARCH
+    + '<h2>Ye page nahi mila</h2>'
+    + '<p>Jo page aap dhoond rahe hain woh mojood nahi, ya link ghalat hai.</p>'
+    + '<a class="btn-primary" href="#/">Home par jayein</a></div>';
+}
+
+/* ---- Router ---- */
+function currentRoute(){
+  var h = location.hash || "#/";
+  var qIndex = h.indexOf("?");
+  var path = qIndex === -1 ? h : h.slice(0, qIndex);
+  var query = {};
+  if(qIndex !== -1){
+    h.slice(qIndex + 1).split("&").forEach(function(pair){
+      var kv = pair.split("=");
+      query[decodeURIComponent(kv[0])] = decodeURIComponent(kv[1] || "");
+    });
+  }
+  return { path: path, query: query };
+}
+function setActiveNav(key){
+  document.querySelectorAll("[data-bn]").forEach(function(a){
+    a.classList.toggle("active", a.getAttribute("data-bn") === key);
+  });
+  document.querySelectorAll("[data-nav]").forEach(function(a){
+    a.classList.toggle("active", a.getAttribute("data-nav") === key);
+  });
+}
+function render(){
+  var r = currentRoute();
+  var parts = r.path.replace(/^#\//, "").split("/").filter(function(s){ return s.length > 0; });
+  var html, navKey = "home";
+
+  if(parts.length === 0){ html = viewHome(); navKey = "home"; }
+  else if(parts[0] === "categories"){ html = viewCategories(); navKey = "categories"; }
+  else if(parts[0] === "category" && parts[1]){ html = viewCategory(parts[1]); navKey = "categories"; }
+  else if(parts[0] === "guide" && parts[1]){ html = viewGuide(parts[1]); navKey = "categories"; }
+  else if(parts[0] === "favorites"){ html = viewFavorites(); navKey = "favorites"; }
+  else if(parts[0] === "search"){ html = viewSearch(r.query.q || ""); navKey = "search"; }
+  else if(parts[0] === "more"){ html = viewMore(); navKey = "more"; }
+  else if(parts[0] === "page" && parts[1]){ html = viewPage(parts[1]); navKey = parts[1]; }
+  else { html = viewNotFound(); navKey = "home"; }
+
+  view.innerHTML = html;
+  setActiveNav(navKey);
+  window.scrollTo(0, 0);
+
+  var heroForm = document.getElementById("heroSearch");
+  if(heroForm){
+    heroForm.addEventListener("submit", function(ev){
+      ev.preventDefault();
+      var q = document.getElementById("heroSearchInput").value.trim();
+      location.hash = "#/search" + (q ? "?q=" + encodeURIComponent(q) : "");
+    });
+  }
+  var searchInput = document.getElementById("searchInput");
+  if(searchInput){
+    renderSearchResults(searchInput.value);
+    searchInput.addEventListener("input", function(){ renderSearchResults(searchInput.value); });
+    if(r.query.q) searchInput.focus();
+  }
+}
+window.addEventListener("hashchange", render);
+document.getElementById("year").textContent = new Date().getFullYear();
+updateFavBadge();
+render();
+</script>
+</body>
+</html>
